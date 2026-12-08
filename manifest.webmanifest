@@ -7,8 +7,8 @@
   "scope": "/on-the-haus-sign-up/",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0e3d25",
-  "theme_color": "#0e3d25",
+  "background_color": "#15263e",
+  "theme_color": "#15263e",
   "icons": [
     {
       "src": "icon-192.png",
