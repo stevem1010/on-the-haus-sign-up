@@ -1,0 +1,32 @@
+{
+  "name": "On the Haus Sign-Up",
+  "short_name": "On the Haus",
+  "description": "Spring 2027 availability sign-up for the On the Haus USTA 3.5 Men's 40 & Over team at Wigwam.",
+  "lang": "en",
+  "start_url": "/on-the-haus-sign-up/",
+  "scope": "/on-the-haus-sign-up/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0e3d25",
+  "theme_color": "#0e3d25",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
