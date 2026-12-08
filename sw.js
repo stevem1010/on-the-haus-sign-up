@@ -1,6 +1,6 @@
 // On the Haus Sign-Up service worker: cache the app shell so the page
 // opens fast and works offline once installed.
-const CACHE = 'ad-me-in-v1';
+const CACHE = 'ad-me-in-v2';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 self.addEventListener('install', (e) => {
