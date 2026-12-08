@@ -545,7 +545,7 @@
       <section class="view" id="view-whosin" aria-labelledby="tab-whosin">
         <h2 class="section-title">Who&rsquo;s in, Monday by Monday</h2>
         <p class="lede">This is the captain&rsquo;s summary of the replies received so far — just for looking. To mark or change your own dates, use the Sign Up tab; nothing on this page can be changed.</p>
-        <p class="updated-line">Last updated Dec 7, 2026 · This summary refreshes as replies come in.</p>
+        <p class="updated-line">Last updated Dec 8, 2026 · This summary refreshes as replies come in.</p>
         <div class="card">
           <div id="whosinList"></div>
         </div>
@@ -648,7 +648,7 @@
               <li><strong>Maybe</strong> — you&rsquo;re the backup list. If someone drops, Steve calls the Maybes first.</li>
               <li><strong>Out</strong> — don&rsquo;t call me that week.</li>
               <li>Mark the whole season once, up front. If something changes, re-mark that date and send Steve a fresh line — newest line wins.</li>
-              <li>Lineups get built from the In list, in rating order with proven pairs kept together where possible. With 13 on the roster, about 6 guys sit each week — rotation is normal, not a demotion.</li>
+              <li>Lineups get built from the In list, in rating order with proven pairs kept together where possible. With 14 on the roster, about 7 guys sit each week — rotation is normal, not a demotion.</li>
             </ul>
           </div>
         </details>
@@ -724,6 +724,7 @@
         { id: "neiss",       name: "Grant Neiss",        last: "Neiss",        level: "3.5", rating: 3.32, status: "Confirmed" },
         { id: "emmert",      name: "Chuck Emmert",       last: "Emmert",       level: "3.5", rating: 3.23, status: "Confirmed" },
         { id: "gamez",       name: "Julio Gamez",        last: "Gamez",        level: "3.5", rating: 3.12, status: "Confirmed" },
+        { id: "furman",      name: "Robert Furman",      last: "Furman",       level: "3.5", rating: 3.10, status: "Confirmed" },
         { id: "antenbring",  name: "Brian Antenbring",   last: "Antenbring",   level: "3.5", rating: null, status: "Expected" },
         { id: "richardson",  name: "Dan Richardson",     last: "Richardson",   level: "3.5", rating: null, status: "Expected" },
         { id: "dellapaolera",name: "Mark della Paolera", last: "della Paolera",level: "3.0", rating: 2.98, status: "Confirmed" },
@@ -740,7 +741,7 @@
       var SLUG_BY_ID = {
         meihaus: "meihaus", hessler: "hessler", tronzo: "tronzo",
         smith: "smith", neiss: "neiss",
-        emmert: "emmert", gamez: "gamez", antenbring: "antenbring",
+        emmert: "emmert", gamez: "gamez", furman: "furman", antenbring: "antenbring",
         richardson: "richardson",
         dellapaolera: "della-paolera", finelli: "finelli",
         elliott: "elliott", ohayre: "ohayre"
@@ -1196,7 +1197,7 @@
       var SLUG_ALIASES = {
         steve: "meihaus", tom: "hessler", marc: "tronzo",
         patrick: "smith", pat: "smith", grant: "neiss",
-        chuck: "emmert", julio: "gamez", dan: "richardson",
+        chuck: "emmert", julio: "gamez", robert: "furman", dan: "richardson",
         mark: "della-paolera", jon: "finelli"
       };
       var linkParam = readPlayerParam();
@@ -1505,7 +1506,7 @@
 
       /* ================= WHO'S IN (read-only summary) ================= */
       /* Snapshot of the replies recorded in the captain's hub, baked into
-         the page when it was last updated (Dec 7, 2026). As of that update
+         the page when it was last updated (Dec 8, 2026). As of that update
          no player had marked anything, so every Monday below has no
          answers yet and the whole roster sits under "Not answered yet."
          whosinMarks: playerId -> { dateIdx: "Y"|"M"|"N" } */
