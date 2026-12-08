@@ -1,0 +1,1554 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAznElEQVR4nO2de5ycdX3v37/f75n7zF6yu7mThJCEgAGFICIkLsqlUC1ae6LVQj1KW7UqHloVW48iUmyx9ngUafVUtBar1fRiOVYoopCTgNxBiJDLJiQht83uZi9zn3me3+/88Xue2U0IkMvszjOb+bxeSTazu/P85nm+96tgciHo7VWsW+cBJnixfdVZndopLRPGnGOMWAGcJgyLMbQhmY3BAGKSz9bC1MIgEGj2Ixgzgu3ANiHMRiPEU9KNbxnd8OzwhJ8/Iu3UG5NFZJI1awRr13rBC5k3n366cPVlwGUIzsMwRyhZu74xxn5MM2mftYUwQAgQIMQ46RlPGwT7MDwO/Mw48mfZ+zdvrv3AmjWKtWsNoOt+nLq/3xoka/EAMq9f3iWT+reNMe/DcIGIKAdjMJ6xhG7Q4Et7UTtLS/JPbxj/b8P4s5cIgVAChMBUPRfBw0KI7+qC/PfsY5uGAFiDYm2NZuqC+hFbb6/DunUuQKp38Qql1fsRXC2UnIkB42kwxgVhP3CL0Fs4FMYKRGMQwhFKggDj6QMYvudJ7zv5dds3AofQ2omiHkQo8VVT4oKl85wonxFwrVAqajwNWntW57WIvoWjRsAMIKUSSmI8r2LgDrfCLcWHt+7xf65Ge8cLeULHXIPyDyAzb1p6XSTKr6SSH8YQNVXXxRiDEAqBokX8LRw9BAKFEApjjKUlolLJD0ei/CrzpqXXERC/pcETuNDx/p5v66dWLTtbSv5eKnm+L/FdhGgRfAv1hsEYDykdoSTa049qzR/mN2x55kR8g+Mh0praaVu97CNI/loIkTCu1yL8FqYCBmM84SjHGFNE88mx9Vtu9793zCbRsRKrvcAF8xNtkcQ3haOuMa4HBs83c1poYWrg05xwFMb17hyrFj/Iw7uLHCMTHL0P4Nv76d5l3e2RxDoRUdeYqutiExwt4m9hamFpzpiq64qIuqY9kliX7l3WzTH6BUenAayN5aVXLemRUt4rlHydcd0qiMhxHr+FFuoIUxWOEzGeflprfXluQ99AQLOv9ptHwwAS0D7x/0wo8VqbqBDOiR+8hRbqBGNcEVGO8cyvtNaX5Tb0DXAU5tCrmUATif/eFvG3EFoI4Ziq5wolXiulvDe9akkPfoj+FX/tFb93I4JHlkQyefGgdNRKU3VbxN9CuGGMKyKOo13viWzKXMQb+qrcVCu7eAlenjt6exU3odvy4lvSUSuN61ZbxN9C6CGEY1y3Kh21si0vvsVNaHp7X9YpPjIDrFmjWLfObVu15MMioq620Z6Ww9tCs0BE/OjQ1W2rlnyYdetc1qw5IhO81AS6EclN6PSqJWdKKZ/EGAdadTwtNB1s+bQQrtb63NyGvucC2p74Q4drAEvka1ACcaeQIuZbTi3ib6HZIDAgpIgJxJ0TcgOH0PKhDODb/Zl9Sz8iI+pcW97QSnK10KQQKON6royoczP7ln7kSP7ARG6QgEmvWtIthdiKEBmMEbSkfwvNDYMQBmOy2piluQ19g1ia1jBRA6xBAEYgviAish2tNS3ib6H5IdBai4hsF4gvAMandf+bFhLQft/uRsad3hYDtDAdEOQBtHHkCr/fWALaaoDeXgkgXPeDwlEOxrSkfwvTCQJjtHCUI1z3g8A4zft/TPuqBZ1GRLcgZJc/maHFAC1MJxiEAKOHhKksG92waxgQMvCKPRF/p3BUd8v2b2GawvoCjur2RPydAPT2KsnF66w3bMy1tAR/C9MawvbZG3MtABev0wKgrfe0JWj5PLSa11uY9jCAh9RnjK3b1mejPZor/KFVr9pA0EILTQ1jPBFRDporACGxSuHyluPbwkkCYWldXg4YMeP8JW1uVGxBill2QGeLCVqY1jAIIdCm36mYZU41Ks4Qgu4W8U8OghmwE2bB2sGwh7dnCH9AsI/gy9as4LpD2IFtdFej4gxHCF4nlFTG1XrCgNoWjhECf/CxP/0YA9oYPM/+67qWkrUGOwx5nAeCr5UUSL84xXEEUgiUAjnhPY0xBIO0WzhOGIxwpMLTr3OMMGeJ4OUWjglSWoI3BjzPUKkYqq6H0da7ikYkmZQkHlP0zLD9RJm0YmZXBK3NYe8lODBUJZuzcYiBg1VKZU02r6lUx98z4kiiEYFSwuZ1jEHXfWj4tIcBMMKc5WA43X+xJf1fBYGEFwJc11AoaqpVg1KC9oxi4dwYC0+JsWhejLmzIszuidLTFSGZkGRSCiGslI9GxJEsICpVg6ethM/mPQpFzcBQlf0DFfb2V9mxp8zOF8vsG6gwmvXwPEMkIohFJY5jGTHQEC28IiytG053BGKBMYaW+fPykNLenqprKJY9tDa0ZxQrliVZeVaK5aclWLwgzuzuCMmkRMpxreC6VkJ7niXMCoZC0bxU3NjmjZoplUkq2tOKU+ZEUSqNEKC1oVDQ7B+ssn1XiU3bijzxbJ7tL5YYGXORUpCISSKOsOOVW5rhyBAI6waIBaJt1dJ9SDG75QQfCiGsWeJ5VtJ72tDdGeHs5UkuOi/D2cuTLJgbI5GQaG2oVA3VqkH7EtxOhBdHdIKPBhOdYIM1+oMzRSJWi0gpKBY1u/aWeWZTgQcfz/LMpgKDw1WUFCQTEqXE+JlaCBBEgvaLtjctNS3rfxwBkVUqmkJJk0pIzl2R5i0XtrHyrDTzZ0dxlKBc0ZQrluAnmkZTgYmmjpSCWNSaQa5n2L2/whPP5vjFQ2M8uTFHvqhJxiXRqGwxwuEQINpWL20Vv+ETvhAUS5pyVTN3ZpRLLmrnyos7OH1xgogjKJY1lYrBGIOUU0fwrwZj8BlREI1aM6jqGjZvL3L3AyP8/MFR9h6oEItIEnGJbvkJAYxoW730pL4VgWNaKGkqFc3y0xJccXEnV/Z2MLsnQqVqKJZ06Ij+5TCRGRJxGzHaP1Dl7nUj3PPAMJu2FYlGJcm4rDncJzNOagZQypo6+YJm2eI4V7+jh0tXtZNJKwoFTaWqEVIgQ070LwdtwGhDNCJJJiXZnMd9G0b53o8H2LK9RCppTSPPO2lJ4ORkACmtpBzLesydFWXNW7t4x+Uz6O50GMvZ8GIzSPujRaAVlBK0pRWDwy4/vvcga/9ziL39Fdoyyo8yNfqkU4+TjgEcJcgXPYQQXHVpJ9e+aybz50QZy3m4riWS6QzPMziOZYTd+yrc8aMD3HXfMMYYUgmFe5Jpg5OKAYyBbNbjNacnuP4P5vKG16UpFjWlikZNI4n/ajDGlmPEo5JEQvLI0zm+8q29/HpzkYyvDU4WnFQMoKTgvW/v5j1XdZNKSnJ5b1qZOseKwDRKpxT5guYHdw3y/bsGcV1z0tyTE1uT2iSwNTOAgFPmRulsV+QLns28niQP+kgQwmafc3mPznaHZafGUXL8eycDpq0GCBJaQfJHCPA05HIe7317N9dfOwcDlMt62tv9LwdPG2IRiVJw23f38w//MkA6qVBqPBM93TPJ01IDSAmeB8OjLlqPR32UhM52h+/fNch1n3+BsZxHOqVOyjCg51mnN1fw+JO/2Mk/rB2go82pEX9Qlj0y6uJ54/+fbph2H0spQb6gyaQVf/SeWUQi9v9KiZrzN6PD4eGnc1z3+RfYsbtMOnVyRT88z5BOKvb2V7ju8ztY98gYMzqdmqRXytYYAVz77pm0pVXtHk43TCsGsMTvMW92lFs/vYBP/tFcvvb5U1myKM7ImFt7gK5r6Gxz2PpCiQ99Zjubtxdpz5wcTOB6hraMYvMLRf7g09vY8kKRGe1OrWFHKcFo1mX+nBhf+dwibvjQPP7q0wuYNztKvuBNOyaYNj6AowRjeY9F82LcdtOpzJ0VYXjUoz1j1fwXb9/D3Q+M0JFRdkiktl1XxZKmPaP46o2LOGNJktGsizPNHnIA1zO0Zxye7yvw8Zt2MDrmkvBj/9JvOhvJelxyYTuf/dg8OtodRsY8OtsVe/urfOzGF9ixp0zbNNKY04IBlLKRjIU+8c/qjpAreEQcgesZIo4kHhN8658P8I1/6icRt46f5x2JCRKMZr1pxwSeL/mf7yta4s96JOK2glQJWzZRLGn++3/r4cNXz6bqGioVjePYPoh0UtE/aJlg557ytPGdmt4EOhLx5wuWgK3ja2v6c3nNH18ziz//yDy0Nn7W15pDiZhkNOvx8Zt28Hxfkbb09Hi4ATzPxvoPIf6YtPdA2uhYoaj55B/N5fpr51Ioaap+VtwYP3te8JjVHeG2m05l4bwYufz0MIeaWgMENv+CuYcS/8s9GNczdHU4rHtkjBv+ahdaQyRymCZIK77+Bes3TIeHHBD/jt1lPvSZ7eOS3xcA1apBKsFf/MkpvOXC9kN8pSO9V2qCJti1t0wq2dzComk1gJKCQkEzd1b0qIgfrCQbGnZZfX4bX/qzhUiJ39Pra4K45OCoy2e+/CJDIy6xmEQ377NFG4jFJEMjLp/58i4OjrgvJX4puPWGhVy6qp3hVyB+GBc4gSaYOytKoWDLSJoVTckAUkDF1aSSkpv/9BTmzrQ2/9FIa8cRDI+6rHp9hi/92YJxJpCWCTIpRd+OIp/98q7atZoxCWQMNcf2s1/exfN9RTK+82o/q00UfunPFrD6/AxDw0fn/CslyBU85s6McPOfnkIqKam4umlLxpuOAYIZOtWq4bPXzeecM1PH7LQ6yjLB6te3ceunFyKlwPUTZq5n6Ghz+OVTOb70jT2kkwrdhBygjTV9/ve39/HLp3J0tju1aI+noepq/vJTC1j9+jaGR10c59ju32jW45wzU3z2uvlUq7arthl5oOkYQPo3/6O/P5vLV7dzcOTYHl4ARwkOjrhcfEE7n/zgXEolXat/cT1DZ7vDv959kO/fNUhnm9NUYb+Aif/tngnnd8fPXyprPvGHc7n4gjYOjh5f2Ndx7P27fHU7H/392YxmPWQT+ktNxQBKCUbHXC5f3cHvv7PnmCXX4XAcweDBKr9zxQw+dPUsRkbHzSitDem04uvf3ccTG/NkUgqvCRwCrW3I8tdbCnzljr2HaDDlC48PvncWv/cO//6dANEG5uTvv7OHy1d3MPoqPkQY0TQMICWUSpqF82Pc8OG5lKu27/VEETzEP3z3TN5+eWeNKIIQaqVquPXv9pAv6NrrYUVQxlAua/7itt0US/qQUObImMuVF3fwB787k4Mj1boQqxCCctVww4fnsnB+jFJJN1XdUNMcNSC8z3xkHl0dDpWKrlvJrhB24sMNH5rHa89Ikc17KDkuTZ/rK3Lbd/eRTqmXjDQME7S2Ycrbv7efX28pWumvDVJCruCx/LQEf/7H8ymVdV2EB9gq20pF09Xh8JmPzAOaK2jQFAwQqO73vL2bC87JMJarb3xeCKi6NmT4uevm05ZWVF37urWnFf92z0Hu/+UYmbQTyri3zfQ6rHt4jH++a4j2NhvxEcLmOeIxyWc/Np90yo5MqWe9v1KCsZzHBedkeM/buxnNNk/+JPQMIKXNUr5maZJr3zXTSudJuLlKQr7gcfriONe9fza5gmenMgffV4KvfWcfY1nXHz0YHhisKZfLe/ztnfsPuT9S2Nj9xz8wh7OXJ33tNgn3TwmyeY9r3zWT1yxNUig2hykU+iMG8ezrr51DKmlrVyZLtgR28tsvncGVF3dYTSMFWkMyLunbWeKffjxoTaEQaQHt2fzFd/91gOe3FUklJFr7mjPncslF7fy3K2YwMjZ5hX4Cqy1TScn1185pmvxJqBlAKcFY1uOqyzp5wzlpsrnJkV4TIYQt/rruv8+hq9OhUg3MCEtk//yTQTZtL5L0iazR0BqSCcmm7UV++JNBMn4dkxB22nTPjAgff/8cKlUz6X2OSgqyOY83nJPmqss6GWsCUyi0DBA4V3NnRfnAu2ZSLGrkFKQbhYBiWTNvdpSPXDObYsmaQhPNjG//8ECoYt5SCb79wwPk8n4RIDbLWyjYkOei+TGK5anJ1gYDez/wrpnMnRWta7BiMhBaBlDSdnKt+c0u5s+OUprCG+n4mue3Lu3kotdnbJmFHNcC9z04yhPP5EklG6sFtIZUUvLEM3nue3DU5io8P+qT9zj/dWl+69LOKS3vFgJKFc382VHW/GaX7SQLcZ1EKBlACCiUNEtPjfOO35hR96jP0R8E/vDds1CK8aI4f4La9+8a9F9opKFrr/39uwYtIwarfgwoBR/6vVkNyV0EUaF3/MYMlp4ap1AKrxYIJQME48mv+e0eujttGn+q75+UkM97vPbMFL/55s5a9MRKXcWDj2d54tk8qWRjcgNBjuKJZ/M8+HjWP4dvh+c9fvPNnaxckfZnH03t2QS2sLC70+Ga3+6hUpka8/V4EDoGkAKKRZu0uWRVe+OkP3ZmTrVqGbEtPV4PJP38wA/uGmjIuQIYA9+/a6BW5AZ+z2/aJzx/uG8jEGiBS1a1s/y0BMWiF8qK0dAxgJCCcsVw5cUdDe/MksK2CS5ZGOfK3o5ag4ynDemk5MEnsjy5MV+TvlMFG/lRPLO5wC+fyJFO2lHnQXfclb0dLFkYp1hqbJmy5xna0oorL+6gXDENY8ZXQqgYQABlP/JzxcWdFApew1WnZUjNmrd20dnhV1XWtsgYfvKLYbsTbAp9AWPsgNuf/HyYcmBeCGt2dLQ7rHlrVygILohEXXFxJ3NnRSlXdOhKpkPFAFLZtsRLLmpndnekFoNv6Jl8LbD01Di957fZiJAQft2N5P89OsbOPWXiUTklzqbxu7x27Smz7pExPx9hUMJOvb5wZZrTFsYplhtvcgS5iNndES65qN1qpBCFjyFkDBBMK7uyt8MSf6OfoA8hBNWq4W2XdhKPjq8YchzJwWGXXzw0StxfPTTZ0NqQjEvuf3iMA4NVIhHLeNrYMYe/c0WX3RATElkr/IraK3s7SCXC1z8cGgYIan7OXZFi2WkJPwHV6FNZSAnFksdrlydZsdyvcxGW6KJRwS8eGp2yeHcw+e7+h0aJRoVd3STsvVuxPMlZy5MUilMf+Xk5WA3qsey0BOeuSIWuRig0RxFYs+ItF7YTDVmxGVjHMxaV/MbqdluPJAVG2yrLvp0ltmwvEp/kJnpt7PU2by+yaVvRLrzTVsq6nuE3VrdbDRWCEo2JMEDUEbzlwvZQaScICQPYcmRNV2eE81ak/LR9eG4SWP+kUNKsPr+NuTPHU/xSCgpFzUNPZu0G+EnkALvvS/DQk1kKJV3bbVCp2K2Wq89vs6+Hzc72+y3OW5GiqzNC1Q1PYiwUDBDcoLOXJ5k3J5z1IwKoVDVzeqKcuyJlHTppCT4alfzyyexRT6Y4XgRhzl8+mSUWlRhtx5oUS9Z0nNMTtbH/STvB8SFg0nlzopy9PBkqARcKBgBrYqx6fSb8bYfA6vPbrH9irFmSiAn6dpTYvL1kzaBJMEF0YG7tKtG3o0QsKqy55ZeLrz6/LXRm40QEbZmrXp8JlYkWCgawQ1sVZy1Pjse1QwgpBKWS5pwzk8ya6Utb3wzKFzVPbswRiVjHtN4wxhCJCJ7+dZ5CcXynWaWqmTUzyjlnJm0/bkgk6+GQfj7lrOXJUE3ibjgDSGGTX4sXxFkwJ2YTOOF8hjVfpbsrwplLEpQqPsH5xWcbNxcmbb+W8BNdT27MI5V9TQpBqaI5c0mC7q5w2daHQwgoVwwL5sRYvCBuBV0IztpwBrD1NoaVK1J+VCMckuHlEKjy885Ooz1sdagxxKKSrTvK/pyi+ibFajmHEZe+XWVifi4CAdqD885Oh950BJvDSMQlK1ekqIYkz9NwBjDGRliWn5awNm3j78krIkiKnbkkYbOwnk2KRRzBgaEqL7xYJhatLzEaA7GoYPuusk1+Ofb9tWdIJiRnLklYggqr+A8grM+0/LQEMiQM23AG8DxDR0axeEGcajW8NmwAKa3JtnBezNa3+OUaUtp5PBu3FHCc+voBBlv7s3VnibIfQRECylXD3FlRFs6L+b5T3S45KZDCVtcuXhCnIxOOrHBDb1mtVqQnwiy/9ifsGgAs07YfxrQGK4G3vlDym1Pq+UFsH8KvtxQQQmCEOYSY2kNCTK8K/3nP6o4wuycktV6NvLjwJzMvmh+3c+Z1U9B/bQLb0oUxvKATy4DjwN7+CqVyfaWx8qfi7dlfwXHstfCH3C5dGKtNfws7BPbMqaRi0fy47wc09kyNZQCsqbBwfswSTDM8RagR36JT4jXiMwaiEcneAxUGD7pEVX2aJQ3gKLu7a2CoUrP/AyZcdEp8nAmbAcb2LC+cH8OYxpdFNJb//H2082ZFaab52lIIXFczb1aU5ITIlVK2GX1ouIpyRN04wHEE/QMVRrJebRhwUBU6b1YU1w2/71SDry3nzYr6Qq+xx2koA2hjiEYks3sift9v8zxE1zV0d0UOSeoIIShVDAMHqyhVn/JobQxKSQYOVimVxyM9QfKwuytSa9JpBggErmv9vmhkakrIXwkNY4Bg2FQ6peiZ4dTmWDYLPA2ZlKJ7RqSW/BLCSub9A9VaqcQJwy912D9QtZWUYjwp1j0j4o9tr8N1pgjBvNWeGU5t02Qjn3tjNYBf35JMKJohiBFA4O/figra0of2AxsDo2NuXR+qEPY9JwpLraEtrWo1QU0kO/CM7WmerLqpY0FDNYDrGXq6HDvOb5JKCCYLxm9CnzMz6ktmvyRCwu7+St0kW6Apd/dXUL7NLPyWzDkzo9YJD3n2fCKEAM81ZNKKnq7Ga/6Gp04Mkz6yctIgBLYH4HD6q/MYTnEEc8pGnURT37swsG2DnWBoSykrxRp5kBNAW1rVvjbG1ucPjbh+Ud+JU6cQdkzM0Ihr+w8mcNvEazcTDDaE25ZSDV9D2zgTCLvBfWaXY1sgmyUHEMCXyrNnRmsSOhhKO5p165blDLLlo1mfAaCmYWbPbK7wcQBjDFFHMLPLLhtpZPSv4SaQ1uFQhceLIy3OC1oV64Wg1uhort0sMNBwBxhCwADNjkYK3yYT/KFEiwFaOKnRYoATROOHo7dwImg4A0jZ3Kr8SMOwtDZ1b4g5UqdcmBdPvBoEhKJ/oWFHMNhE0oEhl4rbBN1Mh8OPvuw/ULHELvwMsTa0Z5wj5weO5zJ+vL894/hDpey1jLHX5gg5grBDCEHFNRwYcv0QeAMngDfsytgal7G854fCmhNjOa/2dZCh7epw/LbIE3+wxhhiUUFXhzOecT7CtZsJApvdHss3fvxlw5WQoHnaAA6HMRw53i/q+5nMEWL9QX6gme9dGIRe40wgf7rCwJBr1586zdHVFEBIm8jbd6AynqH1G2Xmz4rWrUsraHyZPytaa3wJMs77Dvg1R40Wo8cAY0A5dp3qwJDb8GkWjTWBJJTKmkLRI2TjLF8RhmCekWEsd+gkZiGgvc2puwZob3MO0TRSWhOoXLHToZtIdqAEFIpe3VtHjwcN1QDBrMuBg42XBMcKJSGb9xg8WPWnQPgjXqRgdk+kfiNe/FEis3sivqYJ5gQJBg9W/eV9dbjOFKGm+Q+6tZVTJ68GEIJKVbN/wCeiZpFjAQEOVQ/ZwWuMIR4V9MyI4Hn1aVOUQuB5mp4ZEeKxccfaUYLRrMfgkL13zXPr7IiX/QNVKiEYg9NY2SFsPcie/uYK52ljcBzJnv5KbUw5gOdBOqXo6ozg1atN0e/+mtUTpSOjbPsj/lj2kmZPfwXHaXxr4VHD14x7+iuH7DZuFBrKAMEsnZ27y5MwS2cS4Te+7HixVGt8CQbVzp0ZpXuGQ8WrG/3jetCRUfR0RalOaL/0PMOOF0u1RpmmgLAzjnbuLtsZRw0+eGMZQEMkItixu0S+YG3ZZniOAfFt3VkeJz4BrgtzZ0Xr3urnaYjHJfNmR3FdatpSSdi6s9zwvtqjhcGeOV/w2LG7ZCdpn6wtkTCe5dw/UKV/sEo00hy2rPLt7+27SkT8yQbBjKOlp8YnYcaRnaXzmmVJO0vHCLQxRCKS7btKjGYbt0z8mOA/7/7BKvsHqnXLlp8IGh4/UEowchgxhRnBrrCde8rs7a8Q8x+i1oZYTLJiWdKfElE/ggxGiSxdGCcWG99SGYsI9vZX2LnHnxgdgvr6V8JEph0JCdM2nAGEsFOON20r1m+UyCQiWFTxXF/RbjxUwt8bYJjZFeHUU+q/4yCYrb94QYyZ3ZGaHyCV3U/2XF9x0hZz1BX+iJdN24rokJhtDWcAoy1BPbExX9u7FWYE0ywefyZnF1UYG6osVzRLF8WY0eHg1nlRhZ0DpJnR4bBkgT8J2u8qlwoefybX8OkKR4Ngn9kTG/O+/d94hm04A9j5OlYt7tpX/9n69YTdAyAZHKryXF+xtjQbYUOgK05P1pJik3FtxxGcuyJlF3NgTYp4VPJcX5HBoSqROi/mqCeCHQe79pXZvqvkL/lo9KlCwAAwntR5dlPBt2VDcGeOAG0M8bjkqecK9B+oEA22tGtDKiE5d0V60hZVBIs5XveaFMmExPN7DqIRSf+BCk89V5iybfXHA63tFp1nNxUOSR42GqFgALC1LRsey4ZelQtg/aNjtVIHKaBYNixZFOf0xfFJq28J6qaWLIizZFG8VgMUlEqsf3Ss0TmlV0RgOm54LNvw+p+JCMVRtDEkYpJnNhXYs69CNBo+VW6w0nbfQIUnN+Zr+8yEFFQqmjeemyGdnNxFFcEs1Teem6Fc0Qgpanu3ntyYZ9+Ar5Um7QTHB2MgGpXs2VfhmU0FErHwaKpQMEBgWw8NV3l8Yz5UNyiA9uw48vWPjrH3wDiTam33dF14bsb2BkyiEy+koFI1XHhupjaWPSCuvQcqrH90zL4eskGrgYB7fGOeoeFw+SqhYACwZRFSCn7x0KhtkWz0gQ5DsBvsv9aP2spVbbeblMqaJQvjLFucsObPJB5cCnu90xcnWH5awo+a2UiaowT/tX7Urm4NzVO1EEDFNfzioVF/uFdIqJ8QMYDWkExYVb5lW5FEvPFj8wJoDYm44lebCmzcVLDbIf3wZ6VieMuF7aSSckoGVXmeIZWUvPnCdir++EVt7L3buKnAs5sKJBMqNEkxbey927KtyJMb8/beheRsECIGAJsVzhc97l43YtPkIeGAIPn1k/uGa8uxa7H5Toe3XNg+ZVvagyrQN1/QZpNiwbZ6IShXNf96z1CopKzRhmhEcPe6EfLFcGR/JyJUDKA969D9/MFR9g+Go1bESjDJ1hdKrHt0zDq6fktivqB50/ltLJwXo1SZmi3tQkC5rFkwL0bvG9psNloKPGNIJRQPPZFj284SiVjjNWit1muwys8fHLWBg5D5J6FiAINNiu3tr3DPA8Mkk6rhOQHjx6/X/ucQwyNurflEa0M0KnjbWzr9cSVTJ9mEsLVBb7ukczxv4ifKRkZd1v7nkE0oNvjeaW1IJhX3PDBs66ai4YtQhYoBICA4wd0PjDCWa6zKDKR/384Sd68bqa30UVKQK2guWpnh3BUp8gVvSh1PKW1P7dmnJ3njyjS5gkb5TfrplOLudSP07SxZidtAilNKMJbzuPuBkVAw5JEQOgbQBhIJxaZtRX6+YZS2dOOWQNs6Jcmd/z7AWM6tZS+139f6nqt6GnKuAELAe6/qwVGiRuiOEozlXO789wGbE2gQ0XmeoS2t+PmGUTZtK5JINN4kOxJCxwAQmBeW8AaHXb9feKrPAKmU4lfP5fnp/cP+Mjpbl58veFx0XoaVZwXSf+q1lJSCXMFj5VkpLjovU9NCnjZkUoqf3j/MExtzpFNTHxEy+D3Twz4jhri8JZQMYAwkfcfzx/91sHFawMDf/7Afz2M8vm+sCfLeq7r9Fxo/IP29V3UfsnNX+MV53/in/oaUlgTS/8f/dZCtL5RIxsOT+DocoWQAsJIslZSs/ekQu/dXiE9heYTrGdoyiv973zAPPpa1kR9tbdps3uPSi9pZeXaKfKGxSSerjTQrz05x6UXtdkSKsj236ZTi0adz/N/7hg/ZZTzZMAbiUcnu/RXW/nRoyvIjx4vQMkAtxd9f4ds/OkAiMTVq1BhIxCR79le4/c79fkLOZqZd1zqZH3j3zFCF87Rn+MC7Z5JOWUIPhvQmk4pvfr+fHbvLfnnJFJxFGxIJybd/dIC9/eGs65qI0DIA+Ko0o7jrZ8M88lTOrlOd5KdojCHiCL72D/sYGnZruYhA+v/u27pZvjjhx98n9ShHBRsR0ixfnODdb+u2Yyb9YVPRiGDgYJWvfmef3289uffO03b96SNP5bjrZ8O0ZRoXwDhahOARvjKEX+77lTv2kS9oW4czSddyPUNHm8N/3HeQux8Ysb6H7/gWSrbm5/fe0U0u7yFDlNGUPnO+73d6OOO0BHmfOT3P0J52+PmDo/zLPQfpaHMmzRQy2AhUvqD5yh377PLu8Nyil0XoGSCoEfr11gJ3/OiAjcZMwkP0NKSSis3bS3ztO/tJJ9UhFameZ7ju/XNoyzi2J7fuJzh+TDTP/via2YfcH20MqaTiq9/exzObCrVoVr3heTb6dMePDvDrrYXQ1fy8HELPAOBLsoziB/8xyMNPZeseFbLl2LbE4Atf281YziPijM+xHBnzeOcVM3jzG9vI5tzQ1bOAn3TKuvRe0MbvXtXF6JhXm7eqlK0ivfm23eTymkid2zaDqM/DT2X5wX8M0t4Epk+ApmAAGFent9y+h6ERt67OlfHr1W/9xh5+9Xzel5LjsfYzlyT42PvmWNMnxE37tj7J4yNXz+Y1yxLk/ByF1pBO2uTiF/92N/GYrNsEiSBYMTTicsvte4DmMH0CNA0DaH862s7dZW79u73+PJ4Tf4iua+hsd/j7Hx7gP+4dprPdqcXOPb+S8YYPzyOVlOFv1/Qn1sVikv/5sfkk4rI2NS7wb+5+YIRv/fMBZnRE6iKljTHEIoJb/24vO3eXbV9yE5g+AZqGAcA3hdoc7l0/wj/+24AlVvf4H6LrGrpnRPjXew7yje/109E+rrqlFORyHh993xxWrkj5Y8hDTP0+Aq31mmVJrr92rtUCIhjea03Jb36/n3/68UCN2Y8XgfD4x38b4N71I7S3OU1j+gRoKgYAG/Nuzyi+/o/7uXf9qD+H59hvuusZZnQ4PPDwKH/9zb3EJ2QrHSUYHnX5nStn8N6ruhkec0MzxeBoYP0Wl3deMeH8zvj54zHJl/9+Lw88PMaM42QC17X37971o3z9H/fTnlGhyo0cLZqOAfxhDEQigpu/tpunnssfc6bT9azkWv/YGDf81U60NjjSmlkB8bzxnDSf+tC8QyRoM0EKu3zkf3xgDm88J83wqFsrmlPS9mD/2Zd2sf6xsWPWpK4vhJ56Ls/NX9tNJCKaabr9IWg6BgCbF4g6knxB89m/eZG9B6pHPZEhUNsbHsvyqb/chfYnVHvaFnBl8x5LFiW4+RMLatdqQvqv5U8McPMnFnDGkgTZvI0M2c9qs7af+stdrH80S1fn0WkCzzOkk4q9B6p89m9eJF/QRJ1wDLk6HjQlA4B1UJNJWyrxsRtfoH+wSupVmMD1DF2dDusfHeNTf7lznPg9S/zFkmZGu8MtnziFrg6H8iQ3uU82pN891tXhcMsnFjCjw6FY0jiO/cyRiB2rcsOtO7lvwyidr2LD235kRf9glY/d+AJ7+yskQ17r82poWgaA8Qeyc0/5FZnAji+B7k6HH/5kiE9+caff52urJh1lib89o/jq5xex9NR4bX9VsyPYw7Zofoyv3riI9oyyTKDGmQADf3rLTn5w1yBdnXa/2eE0fTjx79xTflWB0wxoagaA8WFRhzPBxFCmUoJ0SvK3d/bzxdv3IKWoSUHHERTLPvHfuIgzliQa3olWbwRMcMaSxDgTlH1NoK1PkExI/vr/7OUrd+wlGZdEHHFICPVw4k9PUkZ+qiHaVi9t/k+B3wmV91g0L8ZtN53K3FkRhkc92jOKXMHji7fv4e4HRujIKAy+w+tMkPw3LuKMJUlGs80V8TkWWOfV4fm+Ah+/aQejYy6JhBUWUtjgwkjW45IL2/nsx+bR0e4wMubR2a7Y22+Jf8eeMm2pqSuvnmxMGwYAf6xKwWPurChf+JNTeOM5GR75VY5bvr6bTduKdEywcR2/gGxGh1OT/GEa2jpZCCI4z/cV+R9f2MHBEZd0cpyg7fYbl1Pnx/nzj87jTa9v45dPZfnc/3qRvf2VaWH2TMS0YgAYV/fdMyL81iWd/MvdQ2Rz3iEq23FsnP+MJQlu+cQCFs2P1SIkJwOCSM6e/gqfvnUXG7cUDsmnKCUoFDxiMcm73trFT+8fYeBgddqYPRMx7RgAbI2860Ku4JFJKZSyJk8wQGrYj/Pf/IkFdHU408bhPRYETu3ImMtNX93NuofH6Gh3MP76JennRbI5j1RS+WHTRp+6/piWDAA+sfvTk40fy/c05HIe7317N9dfOweDDROebMQfwNOGWESiFNz23f38w78MkE5agRFkxW2LpQl1V9eJYNoywEQIMe703vChufzWJZ0Mj7ogRFPH+esBbez4lxkdEe7bMMLNt+22uwfkpDeQhQJNHwY9GgQaAAMv7q0wPGrVupnGku1oYHziT6cUw6MuW14o4enx750MOCk0QABjIJv1eM3pCa7/g7m84XVpikVNqWInqzVjycPxwBhr/sSjkkRC8sjTOb7yrb38enORTEadNPcBTjIGAL9vteghhOCqSzu59l0zmT8nyljOw3XNtPcHPM/gOIK2tGL3vgp3/OgAd903jPGH606X+P7R4qRjAKBm345lbc5gzVu7eMflM+judBjLeXienf48XSRhsMlGKUv4g8MuP773IGv/c4i9/RXafKk/HaM8r4aTkgECKGX3e+ULmmWL41z9jh4uXdVOJq0oFDSVqt3D1ayOcuDgRiOSZFKSzXnct2GU7/14gC3bS6SSkmhUTrvY/rHgpGYAsM6x8pdOVCqa5acluOLiTq7s7WB2T4RK1VAsaYxpDq0QSHshBIm4tPP5B6rcvW6Eex4YZtO2ItGoJBkfX7V6MkO0rV6qaeyAy1AgSJIVS5pyVTN3ZpRLLmrnyos7OH1xgohfNFepmNAxw0Sij0YFiZik6ho2by9y9wMj/PzBUfYeqBCLSH9keovwfRjR9qalYdmmEwoECbRKRVMo6doC7Ldc2MbKs9LMnx3FUYJyRVOuGJ/w7NKKqWIIY5iQsRXEooJY1Dbt795f4Ylnc/zioTGe3JgjX9Qk47I2oblF+BMgQLStWroPKWb7IxZCItMaj4ARPM9QKGo8bejujHD28iQXnZfh7OVJFsyN1WaWVqqGatWME5kAwThTHCtzBIRqjN2giRk/UyQiiEYEUgqKRc2uvWWe2VTgwcezPLOpwOBwFSUFyYSc9pnc40SwXXC/aFu9dDNSLPPHoLUY4AiQ0hJz1TUUyxqtbUXl4lPirDwrxfLTEixeEGd2d4RkUtoldcaGHF3XoDU1e9tgHdOX3Glj9wALxv0SKW32WinhR2kMhYJm/2CV7btKbNpW5Iln82x/scRo1s4ASsRsLb/BnJRRnaOEQQqBNlscg9klhVxmjJnaRVdNBEtIBqUgk1L+hkjDxi0Fnvp1HqUE7RnFnJ4oC0+JsWhejLmzIszuidLTFSGZkLXfU9JK78MFsgAqVVNjlGzeo1DUDAxV2T9QYW9/lR17yux8scy+gQqjWRuujUSs+dPR5tRMo2ZuUZwSGIwQQmj0LgfBZuBSmrOpf0oREBhYKZ1MSETSSvtK1bB1Z4nnthUwGoSEaESSSUniMUnPjAgAmbRiZlfkJaPepRQcGKqSzXkADBysUiprsnkbjg3eM+LYyE7aZyhjfA1zEocyjwP+Q2SzI4x41n+xJf2PEYFmANuAnogJknGHYEaINoZiyZAvuvQPVmu/42lzyBiR4OvA7AFr+khhHdxEbPw9A+c3rCuHmgQCQBjxrGMMT+NpD3FyFMZNFgy+43qYt6kUKKzZE0AI8VJ9K8a1CxzqBHstD7a+EAjjac8YnnYiFfO8GxWDSDGrFQmqPyYS8oRXG3GUFiyCCNBgpGKelwcf7RtD8KhQAoxpxQ1amN4wRgslQPDowUf7xiQgQN/rB6pboqmF6Q5/xLe+FxtXwCC5x1Q9FyFUgw/XQguTCyGUqXouknsAI7kRObZuWx+Gx4SSAoPX6DO20MKkwOD5NP7Y2LptfdyIlDzQKwG0EHfQsoJamNawGXgtxB0APNArBX6EuX3Vgk4jolsQsssPWbSiQS1MJ1jb3+ghYSrLRjfsGqbmA/T2OvYFc6dVEaZlBrUwvWCMNX8wd45u2DVMb68DmEDKS0Bn3nz66cLVG/3/B9qhhRaaHcb/o40jV2Tv37wZn+aD7K9mDSp7/+bNxvAtEZGypQVamDYwxhMRKY3hW9n7N29mDQrQcKiEl4BJr1rSLYXYihAZjGlpgRaaHQYhDMZktTFLcxv6BrE0reHQwVia3l6V29A3YAyfE6qlBVqYBrC2vzSGz+U29A3Q21uT/vBS6S64EcFziMy+pY9KR55rXO0haCXIWmg+GDzhSKVd/WR2ztbzORPDTTV/AHjpaET7jbV4BnON0abss0grOdBCs8EgwGhTNphrWFtL8B5Cyy8tgb4JzZo1Kreh7zm0vl5ElGqZQi00HYzxREQptL4+t6HvOdasUdzES4o9X97B7e11WLfObVu99E7hqKuN61ZBRCb10C20UBeYqnCciHG9742t33pNQMtH+slXivBYf+CRJZFMXjwoHbXSVF0XIZxJOnULLZw4jHFFxHG06z2RTZmLeENf9XC7fyJeLcQpAZ1etaRHSnmvUOJ1ftVoiwlaCB+McUVEOcYzT2utL89t6BvAp+GX+5WjifFPZIKfCSVe22KCFkKHceL/ldb6sqMhfji6BRmaNajchr4BrfVlxjNPi4jjgKnW5eAttHDCMFURcQLJb4l/Qrb3lXB0jfBr8WpMILgM13tMRJwIxri0QqQtNA7Gt/kjuN5jWjBO/GuPrq/lWMscrEq5YH6iLZL4pnDUNcb1wNBKlrUwtfBpTjgK43p3jlWLH+Th3UWOwuyZiOOp86ldoG31so8g+WshRMK4tZbKVu1QC5MJgzGecJRjjCmi+eTY+i23+987JuIPfuFYYcepr0GNrd9yu+dxgdbmURFxHIQQLbOohUmCwRgXIYSIOI7W5lHP44Kx9Vtu9+39WoHbseDEpPW4rSUzb1r6UQGfE0p2GVfjH7alEVo4URiM8RDCEY7EeHrIwBey/2/r1/EDNEdr7x8J9SDOmtpJXLB0nhPlMwKuFUpFjadBa8+fFR402bTQwqvBYNBgQEollMR4XsXAHW6FW4oPb93j/9wxmzyHo34EOSHdnOpdvEJp9X4EVwslZ2LAeL5WQIgWM7RwBAREbxDCEUracZGePoDhe570vpNft30jwCuVNhwr6k2EgjXIQCVlXr+8Syb1bxtj3ofhAhFRDsZgPBNsftBYf0FMGM3eYozpDeP/HZQnWIEoBHZim8AmWnlYCPFdXZD/nn1s0xAQmNyaOvqYk0VskjVrBGvX1mwzv9/4MuAyBOdhmGOblC1MbXtEy3+e1hDCWsQTVuYYOy57H4bHgZ8ZR/7M79u1WLNGsXat4QTNnSMep95v+JL37+1VrFvnMYFr21ed1amd0jJhzDnGiBXAacKwGEMbktm+dGhpgukFu4BFsx/BmBFsB7YJYTYaIZ6SbnzL6IZnhyf8/BFpp974/4euZhSbuQpnAAAAAElFTkSuQmCC" />
+    <link rel="manifest" href="data:application/octet-stream;base64,eyJiYWNrZ3JvdW5kX2NvbG9yIjoiIzBlM2QyNSIsImRlc2NyaXB0aW9uIjoiU3ByaW5nIDIwMjcgYXZhaWxhYmlsaXR5IHNpZ24tdXAgZm9yIHRoZSBPbiB0aGUgSGF1cyBVU1RBIDMuNSBNZW4ncyA0MCAmIE92ZXIgdGVhbSBhdCBXaWd3YW0uIiwiZGlzcGxheSI6InN0YW5kYWxvbmUiLCJpY29ucyI6W3sicHVycG9zZSI6ImFueSIsInNpemVzIjoiMTkyeDE5MiIsInNyYyI6Imljb24tMTkyLnBuZyIsInR5cGUiOiJpbWFnZS9wbmcifSx7InB1cnBvc2UiOiJhbnkiLCJzaXplcyI6IjUxMng1MTIiLCJzcmMiOiJpY29uLTUxMi5wbmciLCJ0eXBlIjoiaW1hZ2UvcG5nIn0seyJwdXJwb3NlIjoibWFza2FibGUiLCJzaXplcyI6IjUxMng1MTIiLCJzcmMiOiJpY29uLW1hc2thYmxlLTUxMi5wbmciLCJ0eXBlIjoiaW1hZ2UvcG5nIn1dLCJsYW5nIjoiZW4iLCJuYW1lIjoiT24gdGhlIEhhdXMgU2lnbi1VcCIsIm9yaWVudGF0aW9uIjoicG9ydHJhaXQiLCJzY29wZSI6Ii4uLyIsInNob3J0X25hbWUiOiJPbiB0aGUgSGF1cyIsInN0YXJ0X3VybCI6Ii4uL2luZGV4Lmh0bWwiLCJ0aGVtZV9jb2xvciI6IiMwZTNkMjUifQ==" />
+    <meta name="theme-color" content="#0e3d25" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="On the Haus" />
+    <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+    <title>On the Haus Sign-Up</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #eef2ea;
+        --surface: #ffffff;
+        --surface-2: #f4f7f1;
+        --ink: #17251d;
+        --ink-soft: #4c5d53;
+        --line: #d5ddd0;
+        --green: #175737;
+        --green-deep: #0e3d25;
+        --green-ink: #ffffff;
+        --ball: #c6de4e;
+        --ball-ink: #22330a;
+        --amber: #b97a0f;
+        --amber-bg: #fdf3dd;
+        --red: #b3352b;
+        --red-bg: #fbeae8;
+        --yes-bg: #175737;
+        --yes-ink: #ffffff;
+        --maybe-bg: #f2c14e;
+        --maybe-ink: #3a2c05;
+        --no-bg: #e3e8e0;
+        --no-ink: #5a6a5f;
+        --chip-bg: #e7ede2;
+        --shadow: 0 1px 2px rgba(14, 45, 28, .07), 0 4px 14px rgba(14, 45, 28, .06);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0d1712;
+          --surface: #152219;
+          --surface-2: #1a2b20;
+          --ink: #e9f0e8;
+          --ink-soft: #a7b8ab;
+          --line: #2b4234;
+          --green: #2e7d52;
+          --green-deep: #123524;
+          --ball: #c6de4e;
+          --amber: #e5aa3c;
+          --amber-bg: #3a2d10;
+          --red: #e07a6e;
+          --red-bg: #3d1d19;
+          --yes-bg: #2e7d52;
+          --maybe-bg: #8a6a1d;
+          --maybe-ink: #ffe9ad;
+          --no-bg: #243528;
+          --no-ink: #93a797;
+          --chip-bg: #1f3125;
+          --shadow: 0 1px 2px rgba(0,0,0,.35), 0 4px 14px rgba(0,0,0,.3);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 16px;
+        line-height: 1.45;
+      }
+      button, select, textarea, summary { font: inherit; }
+      button, [role="button"], select, summary { min-height: 2.75rem; }
+      :focus-visible { outline: 3px solid var(--ball); outline-offset: 2px; }
+
+      /* ---------- Header ---------- */
+      .hero {
+        background: var(--green-deep);
+        color: #eef4ec;
+        padding: 22px 18px 18px;
+        border-bottom: 5px solid var(--ball);
+      }
+      .hero-inner { max-width: 860px; margin: 0 auto; }
+      .hero h1 {
+        font-family: "Barlow Condensed", "Barlow", sans-serif;
+        font-size: 44px;
+        font-weight: 700;
+        letter-spacing: .04em;
+        text-transform: uppercase;
+        margin: 0;
+        line-height: .95;
+      }
+      .hero h1 .ball-dot { color: var(--ball); }
+      .hero .sub {
+        margin: 8px 0 0;
+        font-size: 15px;
+        color: #c9dccd;
+        max-width: 34em;
+      }
+      .hero-meta {
+        display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px;
+      }
+      .hero-meta span {
+        background: rgba(255,255,255,.1);
+        border: 1px solid rgba(255,255,255,.22);
+        border-radius: 999px;
+        padding: 5px 11px;
+        font-size: 13px; font-weight: 600;
+      }
+      .hero-meta span.tentative {
+        background: var(--ball); color: var(--ball-ink); border-color: var(--ball);
+      }
+
+      /* ---------- Tabs ---------- */
+      .tabs {
+        position: sticky; top: 0; z-index: 20;
+        background: var(--surface);
+        border-bottom: 1px solid var(--line);
+        box-shadow: 0 2px 8px rgba(10,30,18,.06);
+      }
+      .tabs-inner {
+        max-width: 860px; margin: 0 auto;
+        display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 6px;
+        padding: 8px 10px;
+      }
+      .tab {
+        border: 1px solid var(--line);
+        background: var(--surface-2);
+        color: var(--ink-soft);
+        border-radius: 8px;
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 18px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase;
+        cursor: pointer; padding: 8px 4px;
+      }
+      .tab[aria-selected="true"] {
+        background: var(--green); color: var(--green-ink); border-color: var(--green);
+      }
+
+      main { max-width: 860px; margin: 0 auto; padding: 18px 14px 40px; }
+      .view { display: none; }
+      .view.active { display: block; }
+
+      h2.section-title {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 26px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+        margin: 26px 0 4px;
+      }
+      h2.section-title:first-child { margin-top: 4px; }
+      .step-num {
+        display: inline-flex; align-items: center; justify-content: center;
+        width: 30px; height: 30px; border-radius: 50%;
+        background: var(--ball); color: var(--ball-ink);
+        font-family: "Barlow Condensed", sans-serif; font-size: 18px; font-weight: 700;
+        margin-right: 9px; vertical-align: 3px;
+      }
+      .lede { color: var(--ink-soft); margin: 4px 0 14px; max-width: 40em; }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        padding: 16px;
+        margin-bottom: 16px;
+      }
+
+      /* ---------- Player picker ---------- */
+      .name-grid {
+        display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px;
+      }
+      .name-chip {
+        border: 1.5px solid var(--line);
+        background: var(--surface);
+        color: var(--ink);
+        border-radius: 8px;
+        padding: 10px 12px;
+        text-align: left;
+        cursor: pointer;
+        min-height: 3.25rem;
+      }
+      .name-chip .nm { display: block; font-weight: 600; font-size: 16px; line-height: 1.2; }
+      .name-chip .tag { display: block; font-size: 12.5px; color: var(--ink-soft); margin-top: 2px; }
+      .name-chip[aria-pressed="true"] {
+        background: var(--green); border-color: var(--green); color: #fff;
+      }
+      .name-chip[aria-pressed="true"] .tag { color: #cfe3d2; }
+
+      /* ---------- Date rows / segmented ---------- */
+      .bulk-row { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+      .btn {
+        border: 1px solid var(--line);
+        background: var(--surface);
+        color: var(--ink);
+        border-radius: 8px;
+        padding: 9px 14px;
+        font-weight: 600;
+        cursor: pointer;
+        min-height: 2.75rem;
+      }
+      .btn:active { transform: translateY(1px); }
+      .btn.primary {
+        background: var(--green); border-color: var(--green); color: var(--green-ink);
+      }
+      .btn.ball {
+        background: var(--ball); border-color: var(--ball); color: var(--ball-ink);
+      }
+      .btn.small { min-height: 2.25rem; padding: 5px 11px; font-size: 14.5px; }
+      .date-row {
+        display: flex; align-items: center; gap: 12px;
+        padding: 11px 0;
+        border-bottom: 1px solid var(--line);
+        scroll-margin-top: 84px;
+      }
+      h2.section-title, #sendCard, #otherLocked { scroll-margin-top: 76px; }
+      /* Brief highlight on the row the page just scrolled to, so the eye
+         lands on the next thing to answer. */
+      .date-row.flash {
+        background: var(--amber-bg);
+        border-radius: 8px;
+        box-shadow: 0 0 0 6px var(--amber-bg);
+      }
+      .date-row:last-child { border-bottom: none; }
+      .date-info { flex: 1 1 auto; min-width: 0; }
+      .date-info .d {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 21px; font-weight: 600; letter-spacing: .02em; line-height: 1.1;
+      }
+      .date-info .o { font-size: 13px; color: var(--ink-soft); }
+      .seg { display: flex; gap: 5px; flex: 0 0 auto; }
+      .seg button {
+        border: 1.5px solid var(--line);
+        background: var(--surface-2);
+        color: var(--ink-soft);
+        border-radius: 8px;
+        min-width: 58px;
+        padding: 8px 6px;
+        font-weight: 700; font-size: 14.5px;
+        cursor: pointer;
+        min-height: 2.9rem;
+      }
+      .seg button[data-v="Y"][aria-pressed="true"] { background: var(--yes-bg); border-color: var(--yes-bg); color: var(--yes-ink); }
+      .seg button[data-v="M"][aria-pressed="true"] { background: var(--maybe-bg); border-color: var(--maybe-bg); color: var(--maybe-ink); }
+      .seg button[data-v="N"][aria-pressed="true"] { background: var(--no-bg); border-color: var(--ink-soft); color: var(--ink); }
+      @media (max-width: 480px) {
+        .tab { font-size: 15px; padding: 8px 2px; }
+        .date-row { flex-wrap: wrap; }
+        .seg { width: 100%; }
+        .seg button { flex: 1 1 0; }
+      }
+
+      .progress-line { font-weight: 600; margin: 10px 0 0; }
+      .progress-line .left { color: var(--amber); }
+      /* "Done choosing" escape hatch — appears once a date is marked, for
+         anyone answering just one Monday instead of the whole season. */
+      .done-row { display: none; margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+      .done-row.show { display: block; }
+      .done-row .done-note { color: var(--ink-soft); font-size: 14px; margin: 8px 0 0; }
+
+      /* ---------- Summary / copy ---------- */
+      .summary-box {
+        background: var(--surface-2);
+        border: 1.5px dashed var(--green);
+        border-radius: 10px;
+        padding: 14px;
+        font-size: 15.5px;
+        word-break: break-word;
+        min-height: 64px;
+      }
+      .summary-box .empty { color: var(--ink-soft); }
+      .copy-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
+      a.btn { text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+      a.btn.disabled { opacity: .55; pointer-events: none; }
+      .copied-note { font-weight: 700; color: var(--green); display: none; }
+      .copied-note.show { display: inline; }
+      @media (prefers-color-scheme: dark) { .copied-note { color: var(--ball); } }
+
+      /* ---------- Submit / PWA ---------- */
+      .submit-btn {
+        width: 100%;
+        font-size: 18px; font-weight: 700;
+        padding: 13px 16px;
+        margin-top: 14px;
+        min-height: 3.4rem;
+      }
+      .submit-btn:disabled { opacity: .45; cursor: not-allowed; }
+      .submit-btn:disabled:active { transform: none; }
+      .submit-note { display: none; font-weight: 600; margin: 10px 0 0; }
+      .submit-note.show { display: block; }
+      .submit-note.ok { color: var(--green); }
+      .submit-note.err { color: var(--red); }
+      @media (prefers-color-scheme: dark) { .submit-note.ok { color: var(--ball); } }
+      .fallback-row {
+        margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--line);
+      }
+      .fallback-row .fb-label { color: var(--ink-soft); font-size: 14px; margin: 0; }
+      .fallback-row .copy-row { margin-top: 8px; }
+      .install-hint {
+        display: flex; gap: 10px; align-items: flex-start;
+        background: var(--surface); border: 1px solid var(--line);
+        border-left: 5px solid var(--ball);
+        border-radius: 10px; box-shadow: var(--shadow);
+        padding: 12px 14px; margin-bottom: 16px;
+        font-size: 14.5px;
+      }
+      .install-hint p { margin: 0; flex: 1 1 auto; }
+      .install-hint .hint-close {
+        flex: 0 0 auto; min-height: 2rem; min-width: 2rem;
+        border: none; background: none; color: var(--ink-soft);
+        font-size: 20px; line-height: 1; cursor: pointer; padding: 2px 4px;
+      }
+      textarea.paste {
+        width: 100%; min-height: 110px;
+        border: 1px solid var(--line); border-radius: 8px;
+        background: var(--surface); color: var(--ink);
+        padding: 10px 12px; resize: vertical;
+      }
+
+      /* ---------- Hub ---------- */
+      .date-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+      .date-chip {
+        border: 1.5px solid var(--line);
+        background: var(--surface);
+        color: var(--ink);
+        border-radius: 999px;
+        padding: 7px 13px;
+        font-weight: 600; font-size: 14.5px;
+        cursor: pointer; min-height: 2.5rem;
+      }
+      .date-chip[aria-pressed="true"] { background: var(--green); border-color: var(--green); color: #fff; }
+      .date-chip .cnt { font-weight: 400; opacity: .75; font-size: 13px; }
+      .group-title {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 19px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase;
+        margin: 16px 0 6px;
+      }
+      .group-title:first-child { margin-top: 2px; }
+      .p-row {
+        display: flex; align-items: center; gap: 10px;
+        padding: 7px 0; border-bottom: 1px solid var(--line);
+      }
+      .p-row:last-child { border-bottom: none; }
+      .p-row .who { flex: 1 1 auto; min-width: 0; }
+      .p-row .who .nm { font-weight: 600; }
+      .p-row .who .meta { font-size: 13px; color: var(--ink-soft); }
+      .status-btn {
+        border-radius: 999px; border: 1.5px solid var(--line);
+        min-width: 86px; padding: 7px 10px;
+        font-weight: 700; font-size: 14px; cursor: pointer;
+        background: var(--surface-2); color: var(--ink-soft);
+        min-height: 2.5rem;
+      }
+      .status-btn.st-Y { background: var(--yes-bg); border-color: var(--yes-bg); color: var(--yes-ink); }
+      .status-btn.st-M { background: var(--maybe-bg); border-color: var(--maybe-bg); color: var(--maybe-ink); }
+      .status-btn.st-N { background: var(--no-bg); border-color: var(--ink-soft); color: var(--ink); }
+      .badge {
+        display: inline-block; border-radius: 999px; padding: 3px 10px;
+        font-size: 12.5px; font-weight: 700; letter-spacing: .02em;
+      }
+      .badge.good { background: var(--green); color: #fff; }
+      .badge.ok { background: var(--amber-bg); color: var(--amber); }
+      .badge.short { background: var(--red-bg); color: var(--red); }
+      .badge.none { background: var(--chip-bg); color: var(--ink-soft); }
+      .overview-row {
+        display: flex; align-items: center; gap: 10px;
+        padding: 9px 0; border-bottom: 1px solid var(--line);
+      }
+      .overview-row:last-child { border-bottom: none; }
+      .overview-row .od { font-weight: 700; min-width: 92px; }
+      .overview-row .oc { flex: 1 1 auto; color: var(--ink-soft); font-size: 14.5px; }
+      .warn {
+        background: var(--amber-bg); color: var(--amber);
+        border-radius: 8px; padding: 10px 12px; font-weight: 600; margin: 10px 0;
+      }
+      @media (prefers-color-scheme: dark) { .warn { color: #f3cd85; } }
+
+      /* ---------- Lineup builder ---------- */
+      .slot-row {
+        display: grid; grid-template-columns: 74px 1fr; gap: 10px; align-items: center;
+        padding: 7px 0; border-bottom: 1px solid var(--line);
+      }
+      .slot-row:last-of-type { border-bottom: none; }
+      .slot-label {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 19px; font-weight: 700; letter-spacing: .04em;
+      }
+      .slot-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+      @media (max-width: 480px) { .slot-pair { grid-template-columns: 1fr; } }
+      select.player-select {
+        width: 100%;
+        border: 1px solid var(--line); border-radius: 8px;
+        background: var(--surface); color: var(--ink);
+        padding: 9px 10px; min-height: 2.9rem;
+      }
+      .backup-list { margin: 6px 0 0; padding-left: 20px; }
+      .backup-list li { margin: 3px 0; }
+
+      /* ---------- Who's In (read-only summary) ---------- */
+      .whosin-date { padding: 13px 0; border-bottom: 1px solid var(--line); }
+      .whosin-date:first-child { padding-top: 2px; }
+      .whosin-date:last-child { border-bottom: none; padding-bottom: 2px; }
+      .whosin-head { display: flex; align-items: center; gap: 10px; margin-bottom: 5px; }
+      .whosin-head .wd {
+        flex: 1 1 auto;
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 22px; font-weight: 600; letter-spacing: .02em; line-height: 1.1;
+      }
+      .whosin-group { font-size: 14.5px; margin: 3px 0; }
+      .whosin-group .gl { font-weight: 700; }
+      .whosin-group .names { color: var(--ink-soft); }
+      .whosin-group .names.none-yet { font-style: italic; }
+      .updated-line { color: var(--ink-soft); font-size: 14px; margin: 0 0 14px; }
+
+      /* ---------- Info ---------- */
+      details.info {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        margin-bottom: 12px;
+        overflow: hidden;
+      }
+      details.info summary {
+        cursor: pointer;
+        padding: 14px 16px;
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 21px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase;
+        list-style: none;
+        display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      }
+      details.info summary::-webkit-details-marker { display: none; }
+      details.info summary .chev { color: var(--green); font-size: 18px; transition: transform .15s ease; }
+      details.info[open ] summary .chev { transform: rotate(180deg); }
+      details.info .body { padding: 0 16px 16px; }
+      details.info .body p { margin: 0 0 10px; }
+      details.info .body p:last-child { margin-bottom: 0; }
+      details.info ul { margin: 0 0 10px; padding-left: 20px; }
+      details.info li { margin: 3px 0; }
+      .kv { display: grid; grid-template-columns: 118px 1fr; gap: 4px 12px; margin-bottom: 10px; }
+      .kv dt { font-weight: 700; }
+      .kv dd { margin: 0; color: var(--ink-soft); }
+      .roster-row {
+        display: flex; align-items: baseline; gap: 10px;
+        padding: 8px 0; border-bottom: 1px solid var(--line);
+      }
+      .roster-row:last-child { border-bottom: none; }
+      .roster-row .rn { flex: 1 1 auto; font-weight: 600; }
+      .roster-row .rn .sub { display: block; font-weight: 400; font-size: 13px; color: var(--ink-soft); }
+      .roster-row .lvl {
+        font-family: "Barlow Condensed", sans-serif; font-weight: 700; font-size: 17px;
+        background: var(--chip-bg); border-radius: 6px; padding: 2px 9px;
+      }
+      .roster-row .rt { color: var(--ink-soft); font-size: 14px; min-width: 44px; text-align: right; }
+      footer {
+        max-width: 860px; margin: 0 auto; padding: 0 14px 34px;
+        color: var(--ink-soft); font-size: 13.5px;
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * { transition: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-inner">
+        <h1>On the Haus<span class="ball-dot">.</span></h1>
+        <p class="sub">Spring 2027 sign-up &amp; team hub — 3.5 Men&rsquo;s 40 &amp; Over, Monday nights at Wigwam. Mark your dates once, and the group-text chaos is over.</p>
+        <div class="hero-meta">
+          <span class="tentative">Schedule tentative — official dates pending</span>
+          <span>Wigwam Tennis Center</span>
+          <span>6:00 / 7:30 PM staggered starts</span>
+          <span>Team #7593210411</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="tabs" aria-label="Page sections">
+      <div class="tabs-inner">
+        <button class="tab" id="tab-signup" aria-selected="true" data-view="signup">Sign Up</button>
+        <button class="tab" id="tab-whosin" aria-selected="false" data-view="whosin">Who&rsquo;s In</button>
+        <button class="tab" id="tab-hub" aria-selected="false" data-view="hub">Captain&rsquo;s Hub</button>
+        <button class="tab" id="tab-info" aria-selected="false" data-view="info">Team Info</button>
+      </div>
+    </nav>
+
+    <main>
+      <!-- ================= SIGN-UP VIEW ================= -->
+      <section class="view active" id="view-signup" aria-labelledby="tab-signup">
+        <div class="install-hint" id="installHint" hidden>
+          <p><strong>Put this on your Home Screen:</strong> tap the Share button, then &ldquo;Add to Home Screen&rdquo; — it opens like an app, no app store needed.</p>
+          <button class="hint-close" id="installHintClose" type="button" aria-label="Dismiss">&times;</button>
+        </div>
+        <h2 class="section-title" id="whoTitle"><span class="step-num">1</span>Who are you?</h2>
+        <p class="lede" id="whoLede">Tap your name. That&rsquo;s the only &ldquo;login&rdquo; there is.</p>
+        <div class="card" id="nameCard">
+          <div class="name-grid" id="nameGrid"></div>
+        </div>
+        <div class="card" id="lockedWho" hidden>
+          <p style="margin:0;">You&rsquo;re signing up as <strong id="lockedName"></strong>. This is your personal link, so the page is already set to you — just mark your Mondays below.</p>
+        </div>
+        <div class="card" id="otherLocked" hidden>
+          <p style="margin:0 0 8px;"><strong id="otherLockedName"></strong> is locked to him.</p>
+          <p style="margin:0;">Only he can mark his own dates, on his own personal link — and only Steve, the captain, can mark dates for someone else. Tap your own name above to mark your Mondays.</p>
+        </div>
+
+        <h2 class="section-title" id="datesTitle"><span class="step-num">2</span>Mark your Mondays</h2>
+        <p class="lede" id="datesLede">For each Monday: <strong>In</strong> if you want to play, <strong>Maybe</strong> if you could be a backup, <strong>Out</strong> if you can&rsquo;t. You don&rsquo;t have to mark them all in one sitting — answer just the Monday you know about and send that; you can come back for the rest anytime. These are the expected Mondays — the official schedule isn&rsquo;t out yet, and Steve will confirm the real dates when it drops.</p>
+        <div class="card" id="datesCard">
+          <div class="bulk-row">
+            <button class="btn small" id="bulkAllIn" type="button">Mark all In</button>
+            <button class="btn small" id="bulkClear" type="button">Clear all</button>
+          </div>
+          <div id="signupDates"></div>
+          <p class="progress-line" id="signupProgress"></p>
+          <div class="done-row" id="doneRow">
+            <button class="btn ball" id="doneChoosing" type="button">Done choosing? Jump to send ↓</button>
+            <p class="done-note">You can send just the dates you&rsquo;ve marked — blank Mondays simply aren&rsquo;t in your line yet, and you can send a fresh one later.</p>
+          </div>
+        </div>
+
+        <h2 class="section-title" id="sendTitle"><span class="step-num">3</span>Send it in</h2>
+        <p class="lede" id="sendLede">No copying, no texting, no emailing. Tap <strong>Submit my availability</strong> and the team&rsquo;s Google Form opens with your name and picks already filled in — just tap Submit on the form. The line below is exactly what gets filled in. Changed your mind later? Re-mark and submit again — the newest submission wins.</p>
+        <div class="card" id="sendCard">
+          <div class="summary-box" id="summaryBox"><span class="empty">Pick your name above and mark at least one date — your line will appear here.</span></div>
+          <a class="btn ball submit-btn disabled" id="submitBtn" href="https://docs.google.com/forms/d/e/1FAIpQLSf8zI1SoMWkCd_znJJ7TtT7WOijIbEBiExP2rSKMpmnvd8IkQ/viewform" target="_blank" rel="noopener" aria-disabled="true">Submit my availability</a>
+          <p class="submit-note" id="submitNote" role="status"></p>
+          <div class="fallback-row">
+            <p class="fb-label">If Submit ever doesn&rsquo;t go through, the old ways still work:</p>
+            <div class="copy-row">
+              <button class="btn" id="copySignup" type="button">Copy my line</button>
+              <a class="btn primary disabled" id="emailSignup">Email it to Steve</a>
+              <span class="copied-note" id="copiedSignup">Copied — now paste it into a text to Steve.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= WHO'S IN VIEW (read-only) ================= -->
+      <section class="view" id="view-whosin" aria-labelledby="tab-whosin">
+        <h2 class="section-title">Who&rsquo;s in, Monday by Monday</h2>
+        <p class="lede">This is the captain&rsquo;s summary of the replies received so far — just for looking. To mark or change your own dates, use the Sign Up tab; nothing on this page can be changed.</p>
+        <p class="updated-line">Last updated Dec 7, 2026 · This summary refreshes as replies come in.</p>
+        <div class="card">
+          <div id="whosinList"></div>
+        </div>
+      </section>
+
+      <!-- ================= CAPTAIN'S HUB VIEW ================= -->
+      <section class="view" id="view-hub" aria-labelledby="tab-hub">
+        <h2 class="section-title">Collect replies</h2>
+        <p class="lede">Paste the lines the guys text you — one per player — and load them into the grid. You can also tap any player&rsquo;s status below to fill things in by hand.</p>
+        <div class="card">
+          <label for="pasteBox" style="font-weight:600; display:block; margin-bottom:8px;">Replies from the team</label>
+          <textarea class="paste" id="pasteBox" placeholder="Hessler: 1/4 Y, 1/11 Y, 1/18 N, 1/25 M …&#10;Tronzo: 1/4 Y, 1/11 Y, …"></textarea>
+          <div class="copy-row">
+            <button class="btn primary" id="loadReplies" type="button">Load replies into grid</button>
+            <span class="copied-note" id="loadedNote"></span>
+          </div>
+          <p style="color:var(--ink-soft); font-size:14px; margin:12px 0 0;">Heads-up: this page doesn&rsquo;t save anything when you close it. Load the replies, build the lineup, and copy it out in the same sitting.</p>
+        </div>
+
+        <h2 class="section-title">Availability by date</h2>
+        <p class="lede">Tap a Monday to see who&rsquo;s in. A match needs 7 players (1 singles + 3 doubles pairs) — 8 or more in means you have a backup.</p>
+        <div class="card">
+          <div class="date-chips" id="hubDateChips"></div>
+          <div id="hubDateDetail"></div>
+        </div>
+
+        <h2 class="section-title">Lineup builder</h2>
+        <p class="lede">For the Monday selected above. &ldquo;Suggest lineup&rdquo; starts from the recommended base lineup and fills gaps with the highest-rated available players; adjust any slot by hand.</p>
+        <div class="card">
+          <div id="lineupWarn"></div>
+          <div class="slot-row">
+            <div class="slot-label">Singles</div>
+            <select class="player-select" id="slot-S" aria-label="Singles player"></select>
+          </div>
+          <div class="slot-row">
+            <div class="slot-label">D1</div>
+            <div class="slot-pair">
+              <select class="player-select" id="slot-D1a" aria-label="Doubles 1, player A"></select>
+              <select class="player-select" id="slot-D1b" aria-label="Doubles 1, player B"></select>
+            </div>
+          </div>
+          <div class="slot-row">
+            <div class="slot-label">D2</div>
+            <div class="slot-pair">
+              <select class="player-select" id="slot-D2a" aria-label="Doubles 2, player A"></select>
+              <select class="player-select" id="slot-D2b" aria-label="Doubles 2, player B"></select>
+            </div>
+          </div>
+          <div class="slot-row">
+            <div class="slot-label">D3</div>
+            <div class="slot-pair">
+              <select class="player-select" id="slot-D3a" aria-label="Doubles 3, player A"></select>
+              <select class="player-select" id="slot-D3b" aria-label="Doubles 3, player B"></select>
+            </div>
+          </div>
+          <div class="copy-row">
+            <button class="btn primary" id="suggestLineup" type="button">Suggest lineup</button>
+            <button class="btn ball" id="copyLineup" type="button">Copy lineup</button>
+            <span class="copied-note" id="copiedLineup">Copied — ready to text the team.</span>
+          </div>
+          <h3 class="group-title">Backups for this date</h3>
+          <div id="backupArea"></div>
+        </div>
+
+        <h2 class="section-title">Season overview</h2>
+        <p class="lede">Every Monday at a glance, plus how often each player is in across the season.</p>
+        <div class="card">
+          <div id="overviewDates"></div>
+        </div>
+        <div class="card">
+          <h3 class="group-title">Player totals</h3>
+          <div id="playerTotals"></div>
+        </div>
+      </section>
+
+      <!-- ================= TEAM INFO VIEW ================= -->
+      <section class="view" id="view-info" aria-labelledby="tab-info">
+        <p class="lede" style="margin-top:4px;">Everything else lives here, in sections you open only if you want it. Nothing here needs a reply.</p>
+
+        <details class="info" open>
+          <summary>Season at a glance <span class="chev">▾</span></summary>
+          <div class="body">
+            <dl class="kv">
+              <dt>League</dt><dd>USTA Adult 40 &amp; Over, 3.5 — Monday PM flight (WIG1 Smith M40S)</dd>
+              <dt>Flight dates</dt><dd>Jan 8 – Apr 27, 2027</dd>
+              <dt>Match nights</dt><dd>Mondays, staggered 6:00 PM / 7:30 PM starts</dd>
+              <dt>Home courts</dt><dd>Wigwam Tennis Center, Litchfield Park</dd>
+              <dt>Expected</dt><dd>About 12 matches against 9 other teams. The official schedule has not been published yet — the Mondays on the sign-up are the expected dates and will be confirmed when it drops.</dd>
+              <dt>Format</dt><dd>Each match is 4 lines: 1 singles + 3 doubles. Seven players play; everyone else is a backup that night.</dd>
+              <dt>Playoffs</dt><dd>Win the flight and it&rsquo;s District Championships (spring winner vs fall winner) May 1, 2 &amp; 8, 2027 at Phoenix Tennis Center, with Sectionals in mid-June.</dd>
+            </dl>
+          </div>
+        </details>
+
+        <details class="info">
+          <summary>How sign-up works <span class="chev">▾</span></summary>
+          <div class="body">
+            <ul>
+              <li><strong>In</strong> — you want to play that Monday.</li>
+              <li><strong>Maybe</strong> — you&rsquo;re the backup list. If someone drops, Steve calls the Maybes first.</li>
+              <li><strong>Out</strong> — don&rsquo;t call me that week.</li>
+              <li>Mark the whole season once, up front. If something changes, re-mark that date and send Steve a fresh line — newest line wins.</li>
+              <li>Lineups get built from the In list, in rating order with proven pairs kept together where possible. With 13 on the roster, about 6 guys sit each week — rotation is normal, not a demotion.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="info">
+          <summary>Roster &amp; ratings <span class="chev">▾</span></summary>
+          <div class="body">
+            <div id="rosterList"></div>
+            <p style="color:var(--ink-soft); font-size:14px; margin-top:10px;">Ratings shown are TennisRecord dynamic ratings from late November 2026, for lineup context only — your official NTRP is what counts with the league. &ldquo;Invited&rdquo; players have been asked and hadn&rsquo;t registered yet when this page was made.</p>
+          </div>
+        </details>
+
+        <details class="info">
+          <summary>Recommended base lineup <span class="chev">▾</span></summary>
+          <div class="body">
+            <p>When all eight core players are available, the analysis of fall results points to:</p>
+            <dl class="kv">
+              <dt>Singles</dt><dd>Marc Tronzo</dd>
+              <dt>Doubles 1</dt><dd>Tom Hessler / Patrick Smith</dd>
+              <dt>Doubles 2</dt><dd>Grant Neiss / Steve Meihaus</dd>
+              <dt>Doubles 3</dt><dd>Julio Gamez / Chuck Emmert</dd>
+              <dt>8th man</dt><dd>Mark della Paolera fills in at D3 with Gamez when someone is out</dd>
+            </dl>
+            <p>Notes from the fall numbers: Hessler/Neiss is the one proven pair on the team (5–2 together, including championship wins), and Gamez had the best fall record of the group at 4–1 in the 40s. The lineup builder in the Captain&rsquo;s Hub starts from this template.</p>
+          </div>
+        </details>
+
+        <details class="info">
+          <summary>The other 9 teams <span class="chev">▾</span></summary>
+          <div class="body">
+            <ul>
+              <li>MVTC1 United First</li>
+              <li>CTC1 UNITED</li>
+              <li>ARR2 Cramer/Thomas (Arrowhead)</li>
+              <li>PTC6 Fellowship (Phoenix Tennis Center)</li>
+              <li>HR1 Butruff/Mason</li>
+              <li>PAS3 Global Syndicate</li>
+              <li>PAS4 Westside Warriors — Scott van Vleet&rsquo;s team</li>
+              <li>PAS5 Smashers</li>
+              <li>KIW1 RecWarriors</li>
+            </ul>
+            <p>Ten teams in the flight, up from eight in each of the last two springs.</p>
+          </div>
+        </details>
+
+        <details class="info">
+          <summary>Match night basics <span class="chev">▾</span></summary>
+          <div class="body">
+            <ul>
+              <li>Check the lineup text from Steve before you head out — start times are staggered, 6:00 or 7:30 PM, and your line decides which one is yours.</li>
+              <li>Be at Wigwam 30 minutes before your start, warmed up and ready to check in with the captain.</li>
+              <li>If you&rsquo;re a Maybe, keep your phone on until lineups lock — you&rsquo;re the first call if someone drops.</li>
+              <li>Running late or a late scratch? Text Steve directly, not the group thread.</li>
+            </ul>
+          </div>
+        </details>
+      </section>
+    </main>
+
+    <footer>
+      On the Haus · Spring 2027 · Captain: Steve Meihaus · Team #7593210411 · Flight dates Jan 8 – Apr 27, 2027. Dates on this page are tentative until the official schedule is published.
+    </footer>
+
+    <script>
+      "use strict";
+
+      /* ---------------- Data ---------------- */
+      var PLAYERS = [
+        { id: "meihaus",     name: "Steve Meihaus",      last: "Meihaus",      level: "3.5", rating: 3.22, status: "Captain" },
+        { id: "hessler",     name: "Tom Hessler",        last: "Hessler",      level: "3.5", rating: 3.64, status: "Confirmed" },
+        { id: "tronzo",      name: "Marc Tronzo",        last: "Tronzo",       level: "3.5", rating: 3.49, status: "Confirmed" },
+        { id: "smith",       name: "Patrick Smith",      last: "Smith",        level: "3.5", rating: 3.42, status: "Confirmed" },
+        { id: "neiss",       name: "Grant Neiss",        last: "Neiss",        level: "3.5", rating: 3.32, status: "Confirmed" },
+        { id: "emmert",      name: "Chuck Emmert",       last: "Emmert",       level: "3.5", rating: 3.23, status: "Confirmed" },
+        { id: "gamez",       name: "Julio Gamez",        last: "Gamez",        level: "3.5", rating: 3.12, status: "Confirmed" },
+        { id: "antenbring",  name: "Brian Antenbring",   last: "Antenbring",   level: "3.5", rating: null, status: "Expected" },
+        { id: "richardson",  name: "Dan Richardson",     last: "Richardson",   level: "3.5", rating: null, status: "Expected" },
+        { id: "dellapaolera",name: "Mark della Paolera", last: "della Paolera",level: "3.0", rating: 2.98, status: "Confirmed" },
+        { id: "finelli",     name: "Jon Finelli",        last: "Finelli",      level: "3.0", rating: 2.70, status: "Confirmed" },
+        { id: "elliott",     name: "Brian Elliott",      last: "Elliott",      level: "3.0", rating: 2.58, status: "Confirmed" },
+        { id: "ohayre",      name: "Brian O'Hayre",      last: "O'Hayre",      level: "3.0", rating: 2.73, status: "Invited" }
+      ];
+      var playerById = {};
+      PLAYERS.forEach(function (p) { playerById[p.id] = p; });
+
+      /* Personal-link values for ?player=<slug>: last names, lowercase,
+         spaces and apostrophes as hyphens (della-paolera, ohayre).
+         "captain" is Steve's master link and unlocks the full name picker. */
+      var SLUG_BY_ID = {
+        meihaus: "meihaus", hessler: "hessler", tronzo: "tronzo",
+        smith: "smith", neiss: "neiss",
+        emmert: "emmert", gamez: "gamez", antenbring: "antenbring",
+        richardson: "richardson",
+        dellapaolera: "della-paolera", finelli: "finelli",
+        elliott: "elliott", ohayre: "ohayre"
+      };
+      var playerBySlug = {};
+      PLAYERS.forEach(function (p) { playerBySlug[SLUG_BY_ID[p.id]] = p; });
+
+      /* Expected Mondays, Jan 4 – Apr 26, 2027 (official schedule pending). */
+      var DATES = [
+        { iso: "2027-01-04", label: "Mon, Jan 4",  short: "1/4" },
+        { iso: "2027-01-11", label: "Mon, Jan 11", short: "1/11" },
+        { iso: "2027-01-18", label: "Mon, Jan 18", short: "1/18" },
+        { iso: "2027-01-25", label: "Mon, Jan 25", short: "1/25" },
+        { iso: "2027-02-01", label: "Mon, Feb 1",  short: "2/1" },
+        { iso: "2027-02-08", label: "Mon, Feb 8",  short: "2/8" },
+        { iso: "2027-02-15", label: "Mon, Feb 15", short: "2/15" },
+        { iso: "2027-02-22", label: "Mon, Feb 22", short: "2/22" },
+        { iso: "2027-03-01", label: "Mon, Mar 1",  short: "3/1" },
+        { iso: "2027-03-08", label: "Mon, Mar 8",  short: "3/8" },
+        { iso: "2027-03-15", label: "Mon, Mar 15", short: "3/15" },
+        { iso: "2027-03-22", label: "Mon, Mar 22", short: "3/22" },
+        { iso: "2027-03-29", label: "Mon, Mar 29", short: "3/29" },
+        { iso: "2027-04-05", label: "Mon, Apr 5",  short: "4/5" },
+        { iso: "2027-04-12", label: "Mon, Apr 12", short: "4/12" },
+        { iso: "2027-04-19", label: "Mon, Apr 19", short: "4/19" },
+        { iso: "2027-04-26", label: "Mon, Apr 26", short: "4/26" }
+      ];
+      var dateIndexByShort = {};
+      DATES.forEach(function (d, i) { dateIndexByShort[d.short] = i; });
+
+      function ratingOf(p) { return p.rating == null ? 3.30 : p.rating; }
+      function ratingText(p) { return p.rating == null ? "—" : p.rating.toFixed(2); }
+      function esc(s) {
+        return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      }
+
+      /* ---------------- Tabs ---------------- */
+      var tabs = document.querySelectorAll(".tab");
+      tabs.forEach(function (tab) {
+        tab.addEventListener("click", function () {
+          tabs.forEach(function (t) { t.setAttribute("aria-selected", t === tab ? "true" : "false"); });
+          document.querySelectorAll(".view").forEach(function (v) { v.classList.remove("active"); });
+          document.getElementById("view-" + tab.getAttribute("data-view")).classList.add("active");
+          window.scrollTo(0, 0);
+        });
+      });
+
+      /* ---------------- Copy helper ---------------- */
+      /* The clipboard always gets the plain, readable text exactly as built —
+         never URL-encoded. Encoding (encodeURI / encodeURIComponent) is only
+         for link addresses, never for copied text. Copy goes through a real
+         text selection first: some in-app browsers route the async clipboard
+         API through a link-style bridge that percent-encodes spaces (%20),
+         while a native selection copy puts the characters on the clipboard
+         untouched. The async API remains as a backup. */
+      function copyText(text, noteEl) {
+        function done() {
+          if (noteEl) {
+            noteEl.classList.add("show");
+            setTimeout(function () { noteEl.classList.remove("show"); }, 3200);
+          }
+        }
+        text = String(text);
+        if (copyViaSelection(text)) { done(); return; }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done, function () { done(); });
+        } else { done(); }
+      }
+      function copyViaSelection(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "0";
+        ta.style.left = "0";
+        ta.style.width = "2em";
+        ta.style.height = "2em";
+        ta.style.padding = "0";
+        ta.style.border = "none";
+        ta.style.outline = "none";
+        ta.style.boxShadow = "none";
+        ta.style.background = "transparent";
+        ta.style.opacity = "0.01";
+        ta.style.fontSize = "16px"; /* keep iOS from zooming on focus */
+        document.body.appendChild(ta);
+        var ok = false;
+        try {
+          ta.focus();
+          ta.select();
+          ta.setSelectionRange(0, text.length);
+          ok = document.execCommand("copy");
+        } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        return ok;
+      }
+
+      /* ---------------- Guided scrolling ---------------- */
+      /* After each answer, move the page to the next thing still to do, so
+         nobody is left staring at a highlighted button wondering what's next.
+         The scroll is instant and driven off the window/document scroll
+         position: smooth scrollIntoView is silently ignored by iOS Safari
+         and in-app browsers inside a frame, which left the page sitting
+         still after every pick on iPhone. The target's computed
+         scroll-margin-top (the sticky tab bar clearance) is subtracted so
+         the row lands at the top of the viewport, clear of the tabs. */
+      function scrollToEl(el) {
+        if (!el) return;
+        function targetY() {
+          var margin = parseFloat(window.getComputedStyle(el).scrollMarginTop) || 0;
+          var y = el.getBoundingClientRect().top +
+            (window.pageYOffset || document.documentElement.scrollTop || 0) - margin;
+          return y < 0 ? 0 : y;
+        }
+        function applyScroll() {
+          var y = targetY();
+          window.scrollTo(0, y);
+          document.documentElement.scrollTop = y;
+          if (document.body) document.body.scrollTop = y;
+        }
+        applyScroll();
+        /* Re-apply on the next frames: iOS can drop a programmatic scroll
+           issued in the same tick as the tap's repaint. */
+        if (window.requestAnimationFrame) {
+          window.requestAnimationFrame(function () {
+            applyScroll();
+            window.requestAnimationFrame(applyScroll);
+          });
+        }
+        setTimeout(applyScroll, 80);
+      }
+      var flashTimer = null;
+      function flashRow(row) {
+        if (!row) return;
+        row.classList.add("flash");
+        clearTimeout(flashTimer);
+        flashTimer = setTimeout(function () { row.classList.remove("flash"); }, 1400);
+      }
+
+      /* ================= SIGN-UP ================= */
+      var signup = { playerId: null, marks: {} }; /* marks: dateIdx -> "Y"|"M"|"N" */
+      /* On a personal link this holds the one player the page is locked to;
+         null on the captain's master link, where anyone can be picked. */
+      var lockedPlayerId = null;
+
+      var nameGrid = document.getElementById("nameGrid");
+      var chipById = {};
+      PLAYERS.forEach(function (p) {
+        var b = document.createElement("button");
+        b.type = "button";
+        b.className = "name-chip";
+        b.setAttribute("aria-pressed", "false");
+        b.innerHTML = '<span class="nm">' + esc(p.name) + '</span>' +
+          '<span class="tag">' + esc(p.level) + (p.status !== "Confirmed" ? " · " + esc(p.status.toLowerCase()) : "") + '</span>';
+        b.addEventListener("click", function () {
+          /* Personal link: another player's name is view-only. Show the
+             locked note and leave signup.playerId (and the copy/email
+             line) on the locked player — his dates can't be touched. */
+          if (lockedPlayerId && p.id !== lockedPlayerId) {
+            showOtherLocked(p);
+            return;
+          }
+          hideOtherLocked();
+          signup.playerId = p.id;
+          nameGrid.querySelectorAll(".name-chip").forEach(function (c) { c.setAttribute("aria-pressed", "false"); });
+          b.setAttribute("aria-pressed", "true");
+          renderSummary();
+          /* Name picked — take them straight to step 2. */
+          scrollToEl(document.getElementById("datesTitle"));
+        });
+        chipById[p.id] = b;
+        nameGrid.appendChild(b);
+      });
+
+      /* Personal link, another player tapped: swap steps 2–3 for the
+         locked note. Nothing about that player's availability is shown —
+         this page holds only the visitor's own marks. */
+      function showOtherLocked(p) {
+        document.getElementById("otherLockedName").textContent = p.name;
+        document.getElementById("otherLocked").hidden = false;
+        ["datesTitle", "datesLede", "datesCard", "sendTitle", "sendLede", "sendCard"].forEach(function (id) {
+          document.getElementById(id).hidden = true;
+        });
+        scrollToEl(document.getElementById("otherLocked"));
+      }
+      function hideOtherLocked() {
+        if (document.getElementById("otherLocked").hidden) return;
+        document.getElementById("otherLocked").hidden = true;
+        ["datesTitle", "datesLede", "datesCard", "sendTitle", "sendLede", "sendCard"].forEach(function (id) {
+          document.getElementById(id).hidden = false;
+        });
+      }
+
+      var signupDatesEl = document.getElementById("signupDates");
+      DATES.forEach(function (d, i) {
+        var row = document.createElement("div");
+        row.className = "date-row";
+        var info = document.createElement("div");
+        info.className = "date-info";
+        info.innerHTML = '<div class="d">' + esc(d.label) + '</div><div class="o">Tentative · opponent TBD · Wigwam</div>';
+        var seg = document.createElement("div");
+        seg.className = "seg";
+        seg.setAttribute("role", "group");
+        seg.setAttribute("aria-label", "Availability for " + d.label);
+        [["Y", "In"], ["M", "Maybe"], ["N", "Out"]].forEach(function (opt) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.setAttribute("data-v", opt[0]);
+          btn.setAttribute("aria-pressed", "false");
+          btn.textContent = opt[1];
+          btn.addEventListener("click", function () {
+            var wasSet = signup.marks[i] === opt[0];
+            if (wasSet) { delete signup.marks[i]; }
+            else { signup.marks[i] = opt[0]; }
+            paintSignupRow(i);
+            renderSummary();
+            /* Un-marking stays put; a fresh answer advances to the next
+               blank Monday, or to step 3 once every date is marked. */
+            if (!wasSet) advanceFromDate(i);
+          });
+          seg.appendChild(btn);
+        });
+        row.appendChild(info);
+        row.appendChild(seg);
+        signupDatesEl.appendChild(row);
+      });
+      function paintSignupRow(i) {
+        var seg = signupDatesEl.children[i].querySelector(".seg");
+        seg.querySelectorAll("button").forEach(function (btn) {
+          btn.setAttribute("aria-pressed", signup.marks[i] === btn.getAttribute("data-v") ? "true" : "false");
+        });
+      }
+      function paintAllSignupRows() { DATES.forEach(function (_, i) { paintSignupRow(i); }); }
+
+      /* After answering date i: scroll to the next still-blank Monday
+         (searching forward first, then wrapping to any earlier blank one).
+         When nothing is blank, land on step 3 — the send buttons. */
+      function advanceFromDate(i) {
+        var next = -1;
+        for (var j = i + 1; j < DATES.length; j++) {
+          if (!signup.marks[j]) { next = j; break; }
+        }
+        if (next === -1) {
+          for (var k = 0; k < i; k++) {
+            if (!signup.marks[k]) { next = k; break; }
+          }
+        }
+        if (next === -1) {
+          scrollToEl(document.getElementById("sendCard"));
+        } else {
+          var row = signupDatesEl.children[next];
+          scrollToEl(row);
+          flashRow(row);
+        }
+      }
+
+      document.getElementById("bulkAllIn").addEventListener("click", function () {
+        DATES.forEach(function (_, i) { signup.marks[i] = "Y"; });
+        paintAllSignupRows(); renderSummary();
+        /* Everything is marked — take them to the send step. */
+        scrollToEl(document.getElementById("sendCard"));
+      });
+      document.getElementById("doneChoosing").addEventListener("click", function () {
+        scrollToEl(document.getElementById("sendCard"));
+      });
+      document.getElementById("bulkClear").addEventListener("click", function () {
+        signup.marks = {};
+        paintAllSignupRows(); renderSummary();
+      });
+
+      function signupLine() {
+        if (!signup.playerId) return null;
+        var parts = [];
+        DATES.forEach(function (d, i) {
+          if (signup.marks[i]) parts.push(d.short + " " + signup.marks[i]);
+        });
+        if (!parts.length) return null;
+        return playerById[signup.playerId].last + ": " + parts.join(", ");
+      }
+      function renderSummary() {
+        var box = document.getElementById("summaryBox");
+        var prog = document.getElementById("signupProgress");
+        var marked = Object.keys(signup.marks).length;
+        var left = DATES.length - marked;
+        prog.innerHTML = marked + " of " + DATES.length + " Mondays marked" +
+          (left > 0 ? ' — <span class="left">' + left + " still blank</span> (blank = no reply yet)" : " — all set");
+        /* As soon as one date is answered, offer the jump straight to
+           step 3 — no need to work through the whole season. */
+        document.getElementById("doneRow").classList.toggle("show", marked > 0);
+        var line = signupLine();
+        if (!signup.playerId) {
+          box.innerHTML = '<span class="empty">Pick your name in step 1 — your line will appear here.</span>';
+        } else if (!line) {
+          box.innerHTML = '<span class="empty">Mark at least one date in step 2 — your line will appear here.</span>';
+        } else {
+          box.textContent = line;
+        }
+        updateEmailButton();
+        updateSubmitButton();
+      }
+      document.getElementById("copySignup").addEventListener("click", function () {
+        var line = signupLine();
+        if (line) copyText(line, document.getElementById("copiedSignup"));
+      });
+      /* "Email it to Steve" — a mailto link rebuilt whenever the line changes.
+         The subject and body are percent-encoded inside the link address only,
+         as mailto links require; the clipboard copy above stays plain text. */
+      function updateEmailButton() {
+        var a = document.getElementById("emailSignup");
+        var line = signupLine();
+        if (!line) {
+          a.classList.add("disabled");
+          a.removeAttribute("href");
+          return;
+        }
+        var subject = "On the Haus availability - " + playerById[signup.playerId].name;
+        a.setAttribute("href", "mailto:stevemeihaus@gmail.com?subject=" +
+          encodeURIComponent(subject) + "&body=" + encodeURIComponent(line));
+        a.classList.remove("disabled");
+      }
+
+      /* ---------------- Submit link ---------------- */
+      /* Submit is a plain link, nothing more. Its address is written
+         on the link itself in the markup above — the sign-up form's
+         own viewform address. As the player marks dates, the link's
+         href gains the two pre-fill parameters the form supports:
+         entry.1173326497 with the player's full name and
+         entry.666829375 with their availability line, each URL-encoded
+         with encodeURIComponent. This page never sends anything
+         anywhere: the only way the form is reached is the player
+         tapping the link, which opens the form in their browser with
+         name and line filled in, and they tap Submit there. */
+      var submitBtn = document.getElementById("submitBtn");
+      var submitNote = document.getElementById("submitNote");
+      var submitBaseHref = submitBtn.getAttribute("href");
+      var openedFormOnce = false;
+      function updateSubmitButton() {
+        var line = signupLine();
+        if (line) {
+          submitBtn.setAttribute("href", submitBaseHref +
+            "?entry.1173326497=" + encodeURIComponent(playerById[signup.playerId].name) +
+            "&entry.666829375=" + encodeURIComponent(line));
+          submitBtn.classList.remove("disabled");
+          submitBtn.removeAttribute("aria-disabled");
+        } else {
+          submitBtn.setAttribute("href", submitBaseHref);
+          submitBtn.classList.add("disabled");
+          submitBtn.setAttribute("aria-disabled", "true");
+        }
+        submitBtn.textContent = openedFormOnce ? "Update my availability" : "Submit my availability";
+      }
+      function showSubmitNote(kind, text) {
+        submitNote.className = "submit-note show " + kind;
+        submitNote.textContent = text;
+      }
+      /* The click handler only updates the label and the note — it
+         does not touch the href or navigate anywhere. The browser
+         follows the plain link on its own. */
+      submitBtn.addEventListener("click", function () {
+        if (!signupLine()) return;
+        openedFormOnce = true;
+        submitBtn.textContent = "Update my availability";
+        showSubmitNote("ok", "The form is open with everything filled in — just hit Submit on the form and you\u2019re done.");
+      });
+
+      /* ---------------- PWA: service worker + install hint ---------------- */
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", function () {
+          navigator.serviceWorker.register("data:application/javascript;base64,LyogT24gdGhlIEhhdXMgU2lnbi1VcCBzZXJ2aWNlIHdvcmtlci4KICAgVGhlIHBhZ2UgaXRzZWxmIGlzIHNlcnZlZCBmcm9tIHRoZSBhcnRpZmFjdCByb290OyB0aGlzIHdvcmtlciBsaXZlcyBpbgogICBhc3NldHMvLCBzbyBpdHMgc2NvcGUgaXMgdGhpcyBmb2xkZXIg4oCUIGl0IHByZWNhY2hlcyB0aGUgYXBwIGljb25zIGFuZAogICBtYW5pZmVzdCBoZXJlIGFuZCBhbnN3ZXJzIHRoZWlyIHJlcXVlc3RzIGNhY2hlLWZpcnN0LiBQYWdlIG5hdmlnYXRpb25zCiAgIGFyZSBsZWZ0IHRvIHRoZSBuZXR3b3JrIHNvIHBsYXllcnMgYWx3YXlzIGdldCB0aGUgY3VycmVudCBzaWduLXVwLiAqLwp2YXIgQ0FDSEUgPSAib24tdGhlLWhhdXMtYXNzZXRzLXYxIjsKdmFyIFBSRUNBQ0hFID0gWyIuL21hbmlmZXN0LndlYm1hbmlmZXN0IiwgIi4vaWNvbi0xOTIucG5nIiwgIi4vaWNvbi01MTIucG5nIiwgIi4vaWNvbi1tYXNrYWJsZS01MTIucG5nIiwgIi4vYXBwbGUtdG91Y2gtaWNvbi5wbmciXTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcigiaW5zdGFsbCIsIGZ1bmN0aW9uIChldmVudCkgewogIGV2ZW50LndhaXRVbnRpbCgKICAgIGNhY2hlcy5vcGVuKENBQ0hFKS50aGVuKGZ1bmN0aW9uIChjYWNoZSkgeyByZXR1cm4gY2FjaGUuYWRkQWxsKFBSRUNBQ0hFKTsgfSkKICAgICAgLnRoZW4oZnVuY3Rpb24gKCkgeyByZXR1cm4gc2VsZi5za2lwV2FpdGluZygpOyB9KQogICk7Cn0pOwoKc2VsZi5hZGRFdmVudExpc3RlbmVyKCJhY3RpdmF0ZSIsIGZ1bmN0aW9uIChldmVudCkgewogIGV2ZW50LndhaXRVbnRpbCgKICAgIGNhY2hlcy5rZXlzKCkudGhlbihmdW5jdGlvbiAoa2V5cykgewogICAgICByZXR1cm4gUHJvbWlzZS5hbGwoa2V5cy5tYXAoZnVuY3Rpb24gKGtleSkgewogICAgICAgIHJldHVybiBrZXkgPT09IENBQ0hFID8gbnVsbCA6IGNhY2hlcy5kZWxldGUoa2V5KTsKICAgICAgfSkpOwogICAgfSkudGhlbihmdW5jdGlvbiAoKSB7IHJldHVybiBzZWxmLmNsaWVudHMuY2xhaW0oKTsgfSkKICApOwp9KTsKCnNlbGYuYWRkRXZlbnRMaXN0ZW5lcigiZmV0Y2giLCBmdW5jdGlvbiAoZXZlbnQpIHsKICBpZiAoZXZlbnQucmVxdWVzdC5tZXRob2QgIT09ICJHRVQiKSByZXR1cm47CiAgZXZlbnQucmVzcG9uZFdpdGgoCiAgICBjYWNoZXMubWF0Y2goZXZlbnQucmVxdWVzdCkudGhlbihmdW5jdGlvbiAoaGl0KSB7CiAgICAgIHJldHVybiBoaXQgfHwgZmV0Y2goZXZlbnQucmVxdWVzdCk7CiAgICB9KQogICk7Cn0pOwo=").catch(function () { /* install extras are optional */ });
+        });
+      }
+      /* iOS Safari has no install prompt, so show the Share → Add to Home
+         Screen hint there — but only in a browser tab, not once the page
+         is already running from the Home Screen. In-memory dismissal only. */
+      (function () {
+        var ua = navigator.userAgent || "";
+        var isIOS = /iPhone|iPad|iPod/.test(ua) ||
+          (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+        var standalone = window.navigator.standalone === true ||
+          (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches);
+        var hint = document.getElementById("installHint");
+        if (isIOS && !standalone && hint) {
+          hint.hidden = false;
+          document.getElementById("installHintClose").addEventListener("click", function () {
+            hint.hidden = true;
+          });
+        }
+      })();
+
+      /* ---------------- Personal links ---------------- */
+      /* ?player=<slug> locks the sign-up to that one player: the full roster
+         stays visible with his name highlighted as "you," he is pre-set, and
+         only his dates can be marked — tapping any other name shows that
+         player as locked (see showOtherLocked), and the copy/email line can
+         only ever be his.
+         ?player=captain is Steve's master link — the full picker, unchanged.
+         When a tag does arrive, all of that still applies (see below). */
+      /* Where the player tag is read from — and why it usually never
+         arrives. The published page does NOT run at the share link's
+         address: the Muse shell renders it inside a sandboxed frame at an
+         opaque blob address (the CVM runtime checks for exactly that —
+         a frame address starting "blob:null/"), and in the plain web shell
+         it sits in a cross-origin gateway frame. Either way, every channel
+         from the outer link is cut before the page loads:
+           - this frame's own location.search / hash: the frame's address
+             is the blob/gateway URL, which never carries ?player=;
+           - window.parent / window.top location: cross-origin (opaque
+             origin in the blob frame) — reading them throws;
+           - document.referrer: empty for a blob frame, and in a
+             cross-origin frame the default strict-origin-when-cross-origin
+             policy trims it to the shell's origin — no path, no query.
+         Verified against the served builds: the reader below is present
+         and runs (the old gate only ever appeared because this code ran
+         and found nothing), and two live checks of ?player=meihaus after
+         the reader shipped still found no tag in any channel. So the tag
+         is lost at the shell→frame boundary, not in this page. The reader
+         stays — it costs nothing and pre-sets the page wherever a tag can
+         arrive — but the no-tag case can no longer be a dead end: it
+         falls back to the name picker, so the public link always opens
+         to a working sign-up. */
+      function playerParamFrom(search) {
+        if (!search) return null;
+        try {
+          var v = new URLSearchParams(search).get("player");
+          return v ? v : null;
+        } catch (e) { return null; }
+      }
+      function readPlayerParam() {
+        var found = playerParamFrom(window.location.search) ||
+          playerParamFrom(window.location.hash.replace(/^#/, "?"));
+        if (found) return found;
+        try { found = playerParamFrom(window.parent.location.search); } catch (e) { found = null; }
+        if (found) return found;
+        try { found = playerParamFrom(window.top.location.search); } catch (e) { found = null; }
+        if (found) return found;
+        if (document.referrer) {
+          var q = document.referrer.indexOf("?");
+          if (q !== -1) {
+            found = playerParamFrom(document.referrer.slice(q).split("#")[0]);
+            if (found) return found;
+          }
+          var h = document.referrer.indexOf("#");
+          if (h !== -1) {
+            found = playerParamFrom(document.referrer.slice(h + 1));
+            if (found) return found;
+          }
+        }
+        return null;
+      }
+      /* Slugs are matched case-insensitively, and a player's first name
+         works as an alias for his last-name slug ("steve" opens Steve
+         Meihaus's page). "brian" is deliberately not an alias — there are
+         three Brians on the roster. */
+      var SLUG_ALIASES = {
+        steve: "meihaus", tom: "hessler", marc: "tronzo",
+        patrick: "smith", pat: "smith", grant: "neiss",
+        chuck: "emmert", julio: "gamez", dan: "richardson",
+        mark: "della-paolera", jon: "finelli"
+      };
+      var linkParam = readPlayerParam();
+      if (linkParam) {
+        linkParam = linkParam.trim().toLowerCase();
+        if (SLUG_ALIASES[linkParam]) linkParam = SLUG_ALIASES[linkParam];
+      }
+      var linkPlayer = linkParam ? playerBySlug[linkParam] : null;
+      if (linkParam === "captain") {
+        /* Master link — full name picker, exactly as before. */
+      } else if (linkPlayer) {
+        lockedPlayerId = linkPlayer.id;
+        signup.playerId = linkPlayer.id;
+        document.getElementById("whoLede").textContent = "This is your personal link — your name is highlighted below. Only you can mark your own dates here; tap another name and you\u2019ll see it\u2019s locked to him.";
+        var ownChip = chipById[linkPlayer.id];
+        ownChip.setAttribute("aria-pressed", "true");
+        ownChip.querySelector(".tag").textContent += " · you";
+        document.getElementById("lockedName").textContent = linkPlayer.name;
+        document.getElementById("lockedWho").hidden = false;
+      } else {
+        /* No tag arrived — which, per the note above, is every open from
+           the live share link, because the shell strips ?player= before
+           this frame loads. The old behavior hid the whole form behind
+           "This link isn't set to a player," which dead-ended every
+           personal link. Instead, open with the full name picker (the
+           captain view): one tap on your own name sets the page to you
+           and the sign-up works exactly as a pre-set link would. An
+           unrecognized tag lands here too, so a typo'd link still opens
+           to a working sign-up instead of a dead end. */
+        document.getElementById("whoLede").textContent = "Tap your name — that sets this page to you, and only your Mondays get marked. That\u2019s the only \u201clogin\u201d there is.";
+      }
+      renderSummary();
+
+      /* ================= CAPTAIN'S HUB ================= */
+      /* hubMarks: playerId -> { dateIdx: "Y"|"M"|"N" } */
+      var hubMarks = {};
+      PLAYERS.forEach(function (p) { hubMarks[p.id] = {}; });
+      var hubDate = 0;
+      var SLOT_IDS = ["S", "D1a", "D1b", "D2a", "D2b", "D3a", "D3b"];
+
+      function countsForDate(i) {
+        var c = { Y: 0, M: 0, N: 0, none: 0 };
+        PLAYERS.forEach(function (p) {
+          var v = hubMarks[p.id][i];
+          if (v) c[v]++; else c.none++;
+        });
+        return c;
+      }
+      function playersForDate(i, code) {
+        return PLAYERS.filter(function (p) { return hubMarks[p.id][i] === code; })
+          .sort(function (a, b) { return ratingOf(b) - ratingOf(a); });
+      }
+
+      /* ---- paste / parse ---- */
+      document.getElementById("loadReplies").addEventListener("click", function () {
+        var text = document.getElementById("pasteBox").value;
+        var note = document.getElementById("loadedNote");
+        var loaded = 0, skipped = [];
+        text.split(/\n+/).forEach(function (raw) {
+          var line = raw.trim();
+          if (!line) return;
+          var lower = line.toLowerCase();
+          var player = null;
+          PLAYERS.forEach(function (p) {
+            if (lower.indexOf(p.last.toLowerCase()) !== -1) {
+              if (!player || p.last.length > player.last.length) player = p;
+            }
+          });
+          if (!player) { skipped.push(line.slice(0, 28)); return; }
+          var re = /(\d{1,2}\/\d{1,2})\s*[-:]?\s*([YMN])/gi, m, any = false;
+          while ((m = re.exec(line)) !== null) {
+            var idx = dateIndexByShort[m[1]];
+            if (idx !== undefined) { hubMarks[player.id][idx] = m[2].toUpperCase(); any = true; }
+          }
+          if (any) loaded++; else skipped.push(line.slice(0, 28));
+        });
+        note.textContent = loaded
+          ? "Loaded " + loaded + " player" + (loaded === 1 ? "" : "s") + (skipped.length ? " · couldn't read: " + skipped.join(" / ") : "")
+          : "Nothing loaded — check the lines include a last name and dates like 1/11 Y.";
+        note.classList.add("show");
+        renderHub();
+      });
+
+      /* ---- date chips + detail ---- */
+      var chipsEl = document.getElementById("hubDateChips");
+      function renderChips() {
+        chipsEl.innerHTML = "";
+        DATES.forEach(function (d, i) {
+          var c = countsForDate(i);
+          var b = document.createElement("button");
+          b.type = "button";
+          b.className = "date-chip";
+          b.setAttribute("aria-pressed", i === hubDate ? "true" : "false");
+          b.innerHTML = esc(d.label.replace("Mon, ", "")) + ' <span class="cnt">· ' + c.Y + " in</span>";
+          b.addEventListener("click", function () { hubDate = i; renderHub(); });
+          chipsEl.appendChild(b);
+        });
+      }
+      var CYCLE = { "": "Y", Y: "M", M: "N", N: "" };
+      var STATUS_LABEL = { Y: "In", M: "Maybe", N: "Out", "": "No reply" };
+      function statusRow(p, i) {
+        var v = hubMarks[p.id][i] || "";
+        var row = document.createElement("div");
+        row.className = "p-row";
+        row.innerHTML = '<div class="who"><span class="nm">' + esc(p.name) + '</span>' +
+          '<span class="meta"> · ' + esc(p.level) + ' · ' + ratingText(p) + '</span></div>';
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "status-btn" + (v ? " st-" + v : "");
+        btn.textContent = STATUS_LABEL[v];
+        btn.setAttribute("aria-label", "Set status for " + p.name + " on " + DATES[i].label);
+        btn.addEventListener("click", function () {
+          var next = CYCLE[v];
+          if (next) hubMarks[p.id][i] = next; else delete hubMarks[p.id][i];
+          renderHub();
+        });
+        row.appendChild(btn);
+        return row;
+      }
+      function renderDateDetail() {
+        var el = document.getElementById("hubDateDetail");
+        el.innerHTML = "";
+        var i = hubDate;
+        var c = countsForDate(i);
+        var head = document.createElement("p");
+        head.style.margin = "2px 0 4px";
+        head.innerHTML = "<strong>" + esc(DATES[i].label) + ", 2027</strong> — " + c.Y + " in · " + c.M + " maybe · " + c.N + " out · " + c.none + " no reply. Tap a status to change it.";
+        el.appendChild(head);
+        [["Y", "In — playing pool"], ["M", "Maybe — backup list"], ["N", "Out"], ["", "No reply yet"]].forEach(function (g) {
+          var list = g[0] === ""
+            ? PLAYERS.filter(function (p) { return !hubMarks[p.id][i]; })
+            : playersForDate(i, g[0]);
+          if (!list.length) return;
+          var t = document.createElement("h3");
+          t.className = "group-title";
+          t.textContent = g[1] + " (" + list.length + ")";
+          el.appendChild(t);
+          list.forEach(function (p) { el.appendChild(statusRow(p, i)); });
+        });
+      }
+
+      /* ---- lineup builder ---- */
+      function fillSelects() {
+        SLOT_IDS.forEach(function (sid) {
+          var sel = document.getElementById("slot-" + sid);
+          var cur = sel.value;
+          sel.innerHTML = "";
+          var none = document.createElement("option");
+          none.value = ""; none.textContent = "— open —";
+          sel.appendChild(none);
+          PLAYERS.forEach(function (p) {
+            var o = document.createElement("option");
+            o.value = p.id;
+            var st = hubMarks[p.id][hubDate];
+            o.textContent = p.last + (st ? " (" + STATUS_LABEL[st] + ")" : " (no reply)");
+            sel.appendChild(o);
+          });
+          sel.value = cur;
+        });
+      }
+      function lineupIds() {
+        var ids = [];
+        SLOT_IDS.forEach(function (sid) {
+          var v = document.getElementById("slot-" + sid).value;
+          if (v) ids.push(v);
+        });
+        return ids;
+      }
+      function renderBackupsAndWarn() {
+        var inLineup = {};
+        lineupIds().forEach(function (id) { inLineup[id] = true; });
+        var c = countsForDate(hubDate);
+        var warnEl = document.getElementById("lineupWarn");
+        if (c.Y === 0 && c.M === 0) {
+          warnEl.innerHTML = '<div class="warn">No replies loaded for ' + esc(DATES[hubDate].label) + ' yet — paste the guys&rsquo; lines above, or set statuses by hand in the list above.</div>';
+        } else if (c.Y < 7) {
+          warnEl.innerHTML = '<div class="warn">Short for ' + esc(DATES[hubDate].label) + ': only ' + c.Y + ' marked In — a match needs 7. Pull from the Maybe list (' + c.M + ') or chase the ' + c.none + ' who haven&rsquo;t replied.</div>';
+        } else {
+          warnEl.innerHTML = "";
+        }
+        var area = document.getElementById("backupArea");
+        var backupsIn = playersForDate(hubDate, "Y").filter(function (p) { return !inLineup[p.id]; });
+        var backupsMaybe = playersForDate(hubDate, "M").filter(function (p) { return !inLineup[p.id]; });
+        if (!backupsIn.length && !backupsMaybe.length) {
+          area.innerHTML = '<p style="color:var(--ink-soft); margin:4px 0 0;">Nobody left over for ' + esc(DATES[hubDate].label) + ' once the lineup is set.</p>';
+          return;
+        }
+        var html = "";
+        if (backupsIn.length) {
+          html += "<p style='margin:4px 0 2px;'><strong>Available, not in the lineup</strong> — first calls if someone drops:</p><ul class='backup-list'>" +
+            backupsIn.map(function (p) { return "<li>" + esc(p.name) + " (" + esc(p.level) + " · " + ratingText(p) + ")</li>"; }).join("") + "</ul>";
+        }
+        if (backupsMaybe.length) {
+          html += "<p style='margin:8px 0 2px;'><strong>Maybe</strong> — next calls after that:</p><ul class='backup-list'>" +
+            backupsMaybe.map(function (p) { return "<li>" + esc(p.name) + " (" + esc(p.level) + " · " + ratingText(p) + ")</li>"; }).join("") + "</ul>";
+        }
+        area.innerHTML = html;
+      }
+      SLOT_IDS.forEach(function (sid) {
+        document.getElementById("slot-" + sid).addEventListener("change", renderBackupsAndWarn);
+      });
+      document.getElementById("suggestLineup").addEventListener("click", function () {
+        var pool = playersForDate(hubDate, "Y").slice();
+        var used = {};
+        function take(id) {
+          var idx = pool.findIndex(function (p) { return p.id === id; });
+          if (idx === -1) return null;
+          used[id] = true;
+          return pool.splice(idx, 1)[0];
+        }
+        function takeNext() { var p = pool.shift(); if (p) used[p.id] = true; return p || null; }
+        var assign = { S: null, D1a: null, D1b: null, D2a: null, D2b: null, D3a: null, D3b: null };
+        /* Singles: Tronzo if in, else the top-rated available player. */
+        assign.S = take("tronzo") || takeNext();
+        /* Proven / recommended pairs first, in line order. */
+        [["D1", "hessler", "smith"], ["D2", "neiss", "meihaus"], ["D3", "gamez", "emmert"]].forEach(function (pair) {
+          var a = take(pair[1]), b = take(pair[2]);
+          if (a && b) { assign[pair[0] + "a"] = a; assign[pair[0] + "b"] = b; }
+          else {
+            if (a) pool.unshift(a);
+            if (b) pool.unshift(b);
+          }
+        });
+        /* della Paolera is the designated D3 fill-in with Gamez. */
+        if (!assign.D3a || !assign.D3b) {
+          var dp = take("dellapaolera"), gz = take("gamez");
+          if (dp && gz) { assign.D3a = gz; assign.D3b = dp; }
+          else {
+            if (dp) pool.unshift(dp);
+            if (gz) pool.unshift(gz);
+          }
+        }
+        /* Fill any open slots from the rest of the In pool, best ratings first,
+           then from the Maybe list if the In pool runs dry. */
+        var maybePool = playersForDate(hubDate, "M").filter(function (p) { return !used[p.id]; });
+        SLOT_IDS.forEach(function (sid) {
+          if (!assign[sid]) {
+            var p = pool.length ? takeNext() : (maybePool.length ? maybePool.shift() : null);
+            if (p) { assign[sid] = p; used[p.id] = true; }
+          }
+        });
+        SLOT_IDS.forEach(function (sid) {
+          document.getElementById("slot-" + sid).value = assign[sid] ? assign[sid].id : "";
+        });
+        renderBackupsAndWarn();
+      });
+      document.getElementById("copyLineup").addEventListener("click", function () {
+        function nm(sid) {
+          var v = document.getElementById("slot-" + sid).value;
+          return v ? playerById[v].last : "TBD";
+        }
+        var inLineup = {};
+        lineupIds().forEach(function (id) { inLineup[id] = true; });
+        var backups = playersForDate(hubDate, "Y").filter(function (p) { return !inLineup[p.id]; })
+          .concat(playersForDate(hubDate, "M").filter(function (p) { return !inLineup[p.id]; }));
+        var text = "On the Haus — " + DATES[hubDate].label + " lineup (tentative date): " +
+          "Singles: " + nm("S") +
+          " · D1: " + nm("D1a") + "/" + nm("D1b") +
+          " · D2: " + nm("D2a") + "/" + nm("D2b") +
+          " · D3: " + nm("D3a") + "/" + nm("D3b") +
+          (backups.length ? " · Backups: " + backups.map(function (p) { return p.last; }).join(", ") : "");
+        copyText(text, document.getElementById("copiedLineup"));
+      });
+
+      /* ---- overview ---- */
+      function renderOverview() {
+        var el = document.getElementById("overviewDates");
+        el.innerHTML = "";
+        DATES.forEach(function (d, i) {
+          var c = countsForDate(i);
+          var badge;
+          if (c.Y + c.M + c.N === 0) badge = '<span class="badge none">No replies</span>';
+          else if (c.Y >= 8) badge = '<span class="badge good">Set + backup</span>';
+          else if (c.Y >= 7) badge = '<span class="badge ok">Set, no backup</span>';
+          else badge = '<span class="badge short">Short — ' + c.Y + ' in</span>';
+          var row = document.createElement("div");
+          row.className = "overview-row";
+          row.innerHTML = '<span class="od">' + esc(d.label) + '</span>' +
+            '<span class="oc">' + c.Y + " in · " + c.M + " maybe · " + c.N + " out · " + c.none + " no reply</span>" + badge;
+          el.appendChild(row);
+        });
+        var totals = document.getElementById("playerTotals");
+        totals.innerHTML = "";
+        PLAYERS.forEach(function (p) {
+          var y = 0, m = 0, n = 0;
+          DATES.forEach(function (_, i) {
+            var v = hubMarks[p.id][i];
+            if (v === "Y") y++; else if (v === "M") m++; else if (v === "N") n++;
+          });
+          var row = document.createElement("div");
+          row.className = "overview-row";
+          row.innerHTML = '<span class="od" style="min-width:132px;">' + esc(p.name) + '</span>' +
+            '<span class="oc">' + y + " in · " + m + " maybe · " + n + " out · " + (DATES.length - y - m - n) + " no reply</span>";
+          totals.appendChild(row);
+        });
+      }
+
+      function renderHub() {
+        renderChips();
+        renderDateDetail();
+        fillSelects();
+        renderBackupsAndWarn();
+        renderOverview();
+      }
+      renderHub();
+
+      /* ================= WHO'S IN (read-only summary) ================= */
+      /* Snapshot of the replies recorded in the captain's hub, baked into
+         the page when it was last updated (Dec 7, 2026). As of that update
+         no player had marked anything, so every Monday below has no
+         answers yet and the whole roster sits under "Not answered yet."
+         whosinMarks: playerId -> { dateIdx: "Y"|"M"|"N" } */
+      var whosinMarks = {};
+      PLAYERS.forEach(function (p) { whosinMarks[p.id] = {}; });
+      function whosinNames(i, code) {
+        var list = code === ""
+          ? PLAYERS.filter(function (p) { return !whosinMarks[p.id][i]; })
+          : PLAYERS.filter(function (p) { return whosinMarks[p.id][i] === code; });
+        return list.slice().sort(function (a, b) { return ratingOf(b) - ratingOf(a); })
+          .map(function (p) { return p.last; });
+      }
+      (function renderWhosIn() {
+        var el = document.getElementById("whosinList");
+        DATES.forEach(function (d, i) {
+          var answered = PLAYERS.some(function (p) { return whosinMarks[p.id][i]; });
+          var block = document.createElement("div");
+          block.className = "whosin-date";
+          var html = '<div class="whosin-head"><span class="wd">' + esc(d.label) + ", 2027</span>" +
+            (answered ? "" : '<span class="badge none">No answers yet</span>') + "</div>";
+          [["Y", "In"], ["M", "Maybe"], ["N", "Out"], ["", "Not answered yet"]].forEach(function (g) {
+            var names = whosinNames(i, g[0]);
+            html += '<p class="whosin-group"><span class="gl">' + g[1] + " (" + names.length + '):</span> ' +
+              (names.length
+                ? '<span class="names">' + esc(names.join(", ")) + "</span>"
+                : '<span class="names none-yet">none yet</span>') + "</p>";
+          });
+          block.innerHTML = html;
+          el.appendChild(block);
+        });
+      })();
+
+      /* ================= INFO: roster ================= */
+      var rosterEl = document.getElementById("rosterList");
+      PLAYERS.forEach(function (p) {
+        var row = document.createElement("div");
+        row.className = "roster-row";
+        row.innerHTML = '<span class="rn">' + esc(p.name) +
+          (p.status !== "Confirmed" ? '<span class="sub">' + esc(p.status) + ' — not yet registered</span>' : "") +
+          (p.id === "meihaus" ? '<span class="sub">Captain</span>' : "") +
+          '</span><span class="lvl">' + esc(p.level) + '</span><span class="rt">' + ratingText(p) + "</span>";
+        rosterEl.appendChild(row);
+      });
+    </script>
+  </body>
+</html>
