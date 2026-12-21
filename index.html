@@ -536,7 +536,7 @@
         </div>
         <p class="sub">Spring 2027 sign-up &amp; team hub for <strong>On the Haus</strong> — 3.5 Men&rsquo;s 40 &amp; Over, Monday nights at Wigwam. Racquet up, ball in play — mark your dates once, and the group-text chaos is over.</p>
         <div class="hero-meta">
-          <span class="tentative">Schedule tentative — official dates pending</span>
+          <span class="tentative">Official schedule — 12 matches, Jan 11 – Apr 19</span>
           <span>Wigwam Tennis Center</span>
           <span>6:00 / 7:30 PM staggered starts</span>
           <span>Team #7593210411</span>
@@ -574,7 +574,7 @@
         </div>
 
         <h2 class="section-title" id="datesTitle"><span class="step-num">2</span>Mark your Mondays</h2>
-        <p class="lede" id="datesLede">For each Monday: <strong>In</strong> if you want to play, <strong>Maybe</strong> if you could be a backup, <strong>Out</strong> if you can&rsquo;t. You don&rsquo;t have to mark them all in one sitting — answer just the Monday you know about and send that; you can come back for the rest anytime. These are the expected Mondays — the official schedule isn&rsquo;t out yet, and Steve will confirm the real dates when it drops.</p>
+        <p class="lede" id="datesLede">For each Monday: <strong>In</strong> if you want to play, <strong>Maybe</strong> if you could be a backup, <strong>Out</strong> if you can&rsquo;t. You don&rsquo;t have to mark them all in one sitting — answer just the Monday you know about and send that; you can come back for the rest anytime. These are the official match dates — opponent, start time, and courts are listed under each Monday.</p>
         <div class="card" id="datesCard">
           <div class="bulk-row">
             <button class="btn small" id="bulkAllIn" type="button">Mark all In</button>
@@ -697,7 +697,7 @@
               <dt>Flight dates</dt><dd>Jan 8 – Apr 27, 2027</dd>
               <dt>Match nights</dt><dd>Mondays, staggered 6:00 PM / 7:30 PM starts</dd>
               <dt>Home courts</dt><dd>Wigwam Tennis Center, Litchfield Park</dd>
-              <dt>Expected</dt><dd>About 12 matches against 9 other teams. The official schedule has not been published yet — the Mondays on the sign-up are the expected dates and will be confirmed when it drops.</dd>
+              <dt>Schedule</dt><dd>12 matches against 9 other teams, Jan 11 – Apr 19, 2027: 7 home at Wigwam, 5 away. Both Paseo trips start at 8:00 PM; Apr 12 at Kiwanis starts at 7:30 PM; the rest are staggered 6:00 / 7:30 PM.</dd>
               <dt>Format</dt><dd>Each match is 4 lines: 1 singles + 3 doubles. Seven players play; everyone else is a backup that night.</dd>
               <dt>Playoffs</dt><dd>Win the flight and it&rsquo;s District Championships (spring winner vs fall winner) May 1, 2 &amp; 8, 2027 at Phoenix Tennis Center, with Sectionals in mid-June.</dd>
             </dl>
@@ -773,7 +773,7 @@
     </main>
 
     <footer>
-      Ad Me In · For On the Haus · Spring 2027 · Captain: Steve Meihaus · Team #7593210411 · Flight dates Jan 8 – Apr 27, 2027. Dates on this page are tentative until the official schedule is published.
+      Ad Me In · For On the Haus · Spring 2027 · Captain: Steve Meihaus · Team #7593210411 · Flight dates Jan 8 – Apr 27, 2027. Official schedule: 12 matches, Jan 11 – Apr 19, 2027.
     </footer>
 
     <script>
@@ -813,25 +813,21 @@
       var playerBySlug = {};
       PLAYERS.forEach(function (p) { playerBySlug[SLUG_BY_ID[p.id]] = p; });
 
-      /* Expected Mondays, Jan 4 – Apr 26, 2027 (official schedule pending). */
+      /* Official Spring 2027 schedule (TennisLink, published Dec 2026):
+         12 Monday matches, Jan 11 – Apr 19, 2027. */
       var DATES = [
-        { iso: "2027-01-04", label: "Mon, Jan 4",  short: "1/4" },
-        { iso: "2027-01-11", label: "Mon, Jan 11", short: "1/11" },
-        { iso: "2027-01-18", label: "Mon, Jan 18", short: "1/18" },
-        { iso: "2027-01-25", label: "Mon, Jan 25", short: "1/25" },
-        { iso: "2027-02-01", label: "Mon, Feb 1",  short: "2/1" },
-        { iso: "2027-02-08", label: "Mon, Feb 8",  short: "2/8" },
-        { iso: "2027-02-15", label: "Mon, Feb 15", short: "2/15" },
-        { iso: "2027-02-22", label: "Mon, Feb 22", short: "2/22" },
-        { iso: "2027-03-01", label: "Mon, Mar 1",  short: "3/1" },
-        { iso: "2027-03-08", label: "Mon, Mar 8",  short: "3/8" },
-        { iso: "2027-03-15", label: "Mon, Mar 15", short: "3/15" },
-        { iso: "2027-03-22", label: "Mon, Mar 22", short: "3/22" },
-        { iso: "2027-03-29", label: "Mon, Mar 29", short: "3/29" },
-        { iso: "2027-04-05", label: "Mon, Apr 5",  short: "4/5" },
-        { iso: "2027-04-12", label: "Mon, Apr 12", short: "4/12" },
-        { iso: "2027-04-19", label: "Mon, Apr 19", short: "4/19" },
-        { iso: "2027-04-26", label: "Mon, Apr 26", short: "4/26" }
+        { iso: "2027-01-11", label: "Mon, Jan 11", short: "1/11", opp: "Away at PAS4 Westside Warriors · 8:00 PM · Paseo Racquet Center" },
+        { iso: "2027-01-25", label: "Mon, Jan 25", short: "1/25", opp: "Home vs KIW1 RecWarriors · 6:00/7:30 PM · Wigwam" },
+        { iso: "2027-02-01", label: "Mon, Feb 1",  short: "2/1",  opp: "Away at ARR2 Arrowhead Cramer/Thomas · 6:00/7:30 PM · The Clubs at Arrowhead" },
+        { iso: "2027-02-08", label: "Mon, Feb 8",  short: "2/8",  opp: "Home vs MVTC1 United First · 6:00/7:30 PM · Wigwam" },
+        { iso: "2027-02-22", label: "Mon, Feb 22", short: "2/22", opp: "Home vs PAS3 Global Syndicate · 6:00/7:30 PM · Wigwam" },
+        { iso: "2027-03-01", label: "Mon, Mar 1",  short: "3/1",  opp: "Away at PAS5 Smashers · 8:00 PM · Paseo Racquet Center" },
+        { iso: "2027-03-08", label: "Mon, Mar 8",  short: "3/8",  opp: "Home vs CTC1 UNITED · 6:00/7:30 PM · Wigwam" },
+        { iso: "2027-03-15", label: "Mon, Mar 15", short: "3/15", opp: "Away at PTC6 Fellowship · 6:00/7:30 PM · Phoenix Tennis Center" },
+        { iso: "2027-03-22", label: "Mon, Mar 22", short: "3/22", opp: "Home vs HR1 Butruff/Mason · 6:00/7:30 PM · Wigwam" },
+        { iso: "2027-04-05", label: "Mon, Apr 5",  short: "4/5",  opp: "Home vs PAS4 Westside Warriors · 6:00/7:30 PM · Wigwam" },
+        { iso: "2027-04-12", label: "Mon, Apr 12", short: "4/12", opp: "Away at KIW1 RecWarriors · 7:30 PM · Kiwanis Recreation Center" },
+        { iso: "2027-04-19", label: "Mon, Apr 19", short: "4/19", opp: "Home vs ARR2 Arrowhead Cramer/Thomas · 6:00/7:30 PM · Wigwam" }
       ];
       var dateIndexByShort = {};
       DATES.forEach(function (d, i) { dateIndexByShort[d.short] = i; });
@@ -1004,7 +1000,7 @@
         row.className = "date-row";
         var info = document.createElement("div");
         info.className = "date-info";
-        info.innerHTML = '<div class="d">' + esc(d.label) + '</div><div class="o">Tentative · opponent TBD · Wigwam</div>';
+        info.innerHTML = '<div class="d">' + esc(d.label) + '</div><div class="o">' + esc(d.opp) + '</div>';
         var seg = document.createElement("div");
         seg.className = "seg";
         seg.setAttribute("role", "group");
@@ -1517,7 +1513,7 @@
         lineupIds().forEach(function (id) { inLineup[id] = true; });
         var backups = playersForDate(hubDate, "Y").filter(function (p) { return !inLineup[p.id]; })
           .concat(playersForDate(hubDate, "M").filter(function (p) { return !inLineup[p.id]; }));
-        var text = "On the Haus — " + DATES[hubDate].label + " lineup (tentative date): " +
+        var text = "On the Haus — " + DATES[hubDate].label + " lineup: " +
           "Singles: " + nm("S") +
           " · D1: " + nm("D1a") + "/" + nm("D1b") +
           " · D2: " + nm("D2a") + "/" + nm("D2b") +
