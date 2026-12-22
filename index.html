@@ -534,10 +534,10 @@
             <p class="hero-meaning"><strong>Ad</strong> — advantage in: the server is one point from the game. <strong>Ad Me In</strong> — put me in the lineup.</p>
           </div>
         </div>
-        <p class="sub">Spring 2027 sign-up &amp; team hub for <strong>On the Haus</strong> — 3.5 Men&rsquo;s 40 &amp; Over, Monday nights at Wigwam. Racquet up, ball in play — mark your dates once, and the group-text chaos is over.</p>
+        <p class="sub">Spring 2027 sign-up &amp; team hub for <strong>On the Haus</strong> — 3.5 Men&rsquo;s 40 &amp; Over, Monday nights. Racquet up, ball in play — mark your dates once, and the group-text chaos is over.</p>
         <div class="hero-meta">
           <span class="tentative">Official schedule — 12 matches, Jan 11 – Apr 19</span>
-          <span>Wigwam Tennis Center</span>
+          <span>Home courts</span>
           <span>6:00 / 7:30 PM staggered starts</span>
           <span>Team #7593210411</span>
         </div>
@@ -696,8 +696,8 @@
               <dt>League</dt><dd>USTA Adult 40 &amp; Over, 3.5 — Monday PM flight (WIG1 Smith M40S)</dd>
               <dt>Flight dates</dt><dd>Jan 8 – Apr 27, 2027</dd>
               <dt>Match nights</dt><dd>Mondays, staggered 6:00 PM / 7:30 PM starts</dd>
-              <dt>Home courts</dt><dd>Wigwam Tennis Center, Litchfield Park</dd>
-              <dt>Schedule</dt><dd>12 matches against 9 other teams, Jan 11 – Apr 19, 2027: 7 home at Wigwam, 5 away. Both Paseo trips start at 8:00 PM; Apr 12 at Kiwanis starts at 7:30 PM; the rest are staggered 6:00 / 7:30 PM.</dd>
+              <dt>Home courts</dt><dd>Litchfield Park</dd>
+              <dt>Schedule</dt><dd>12 matches against 9 other teams, Jan 11 – Apr 19, 2027: 7 home, 5 away. Both Paseo trips start at 8:00 PM; Apr 12 at Kiwanis starts at 7:30 PM; the rest are staggered 6:00 / 7:30 PM.</dd>
               <dt>Format</dt><dd>Each match is 4 lines: 1 singles + 3 doubles. Seven players play; everyone else is a backup that night.</dd>
               <dt>Playoffs</dt><dd>Win the flight and it&rsquo;s District Championships (spring winner vs fall winner) May 1, 2 &amp; 8, 2027 at Phoenix Tennis Center, with Sectionals in mid-June.</dd>
             </dl>
@@ -763,7 +763,7 @@
           <div class="body">
             <ul>
               <li>Check the lineup text from Steve before you head out — start times are staggered, 6:00 or 7:30 PM, and your line decides which one is yours.</li>
-              <li>Be at Wigwam 30 minutes before your start, warmed up and ready to check in with the captain.</li>
+              <li>Be at the courts 30 minutes before your start, warmed up and ready to check in with the captain.</li>
               <li>If you&rsquo;re a Maybe, keep your phone on until lineups lock — you&rsquo;re the first call if someone drops.</li>
               <li>Running late or a late scratch? Text Steve directly, not the group thread.</li>
             </ul>
@@ -789,26 +789,22 @@
         { id: "emmert",      name: "Chuck Emmert",       last: "Emmert",       level: "3.5", rating: 3.23, status: "Confirmed" },
         { id: "gamez",       name: "Julio Gamez",        last: "Gamez",        level: "3.5", rating: 3.12, status: "Confirmed" },
         { id: "furman",      name: "Robert Furman",      last: "Furman",       level: "3.5", rating: 3.10, status: "Confirmed" },
-        { id: "antenbring",  name: "Brian Antenbring",   last: "Antenbring",   level: "3.5", rating: null, status: "Expected" },
-        { id: "richardson",  name: "Dan Richardson",     last: "Richardson",   level: "3.5", rating: null, status: "Expected" },
         { id: "dellapaolera",name: "Mark della Paolera", last: "della Paolera",level: "3.0", rating: 2.98, status: "Confirmed" },
         { id: "finelli",     name: "Jon Finelli",        last: "Finelli",      level: "3.0", rating: 2.70, status: "Confirmed" },
         { id: "elliott",     name: "Brian Elliott",      last: "Elliott",      level: "3.0", rating: 2.58, status: "Confirmed" },
-        { id: "ohayre",      name: "Brian O'Hayre",      last: "O'Hayre",      level: "3.0", rating: 2.73, status: "Invited" }
       ];
       var playerById = {};
       PLAYERS.forEach(function (p) { playerById[p.id] = p; });
 
       /* Personal-link values for ?player=<slug>: last names, lowercase,
-         spaces and apostrophes as hyphens (della-paolera, ohayre).
+         spaces and apostrophes as hyphens (della-paolera).
          "captain" is Steve's master link and unlocks the full name picker. */
       var SLUG_BY_ID = {
         meihaus: "meihaus", hessler: "hessler", tronzo: "tronzo",
         smith: "smith", neiss: "neiss",
-        emmert: "emmert", gamez: "gamez", furman: "furman", antenbring: "antenbring",
-        richardson: "richardson",
+        emmert: "emmert", gamez: "gamez", furman: "furman",
         dellapaolera: "della-paolera", finelli: "finelli",
-        elliott: "elliott", ohayre: "ohayre"
+        elliott: "elliott"
       };
       var playerBySlug = {};
       PLAYERS.forEach(function (p) { playerBySlug[SLUG_BY_ID[p.id]] = p; });
@@ -1253,11 +1249,11 @@
       /* Slugs are matched case-insensitively, and a player's first name
          works as an alias for his last-name slug ("steve" opens Steve
          Meihaus's page). "brian" is deliberately not an alias — there are
-         three Brians on the roster. */
+         two Brians on the roster. */
       var SLUG_ALIASES = {
         steve: "meihaus", tom: "hessler", marc: "tronzo",
         patrick: "smith", pat: "smith", grant: "neiss",
-        chuck: "emmert", julio: "gamez", robert: "furman", dan: "richardson",
+        chuck: "emmert", julio: "gamez", robert: "furman",
         mark: "della-paolera", jon: "finelli"
       };
       var linkParam = readPlayerParam();
