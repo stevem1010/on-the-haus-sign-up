@@ -1,7 +1,7 @@
 // On the Haus Sign-Up service worker. Network-first for the page itself so
 // roster/schedule updates show immediately; cache is only an offline
 // fallback. Old cache versions are deleted on activate.
-const CACHE = 'ad-me-in-v8';
+const CACHE = 'ad-me-in-v9';
 const ASSETS = ['./', 'index.html', 'manifest.webmanifest',
   'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'];
 self.addEventListener('install', (e) => {

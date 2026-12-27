@@ -609,7 +609,7 @@
       <section class="view" id="view-whosin" aria-labelledby="tab-whosin">
         <h2 class="section-title">Who&rsquo;s in, Monday by Monday</h2>
         <p class="lede">This is the captain&rsquo;s summary of the replies received so far — just for looking. To mark or change your own dates, use the Sign Up tab; nothing on this page can be changed.</p>
-        <p class="updated-line">Last updated Dec 21, 2026 · Availability was reset — nobody has signed up yet. This summary refreshes as replies come in.</p>
+        <p class="updated-line">Last updated Dec 27, 2026 · Patrick Smith is in for all 12 matches; Steve Meihaus is in for Jan 11. This summary refreshes as replies come in.</p>
         <div class="card">
           <div id="whosinList"></div>
         </div>
@@ -792,6 +792,7 @@
         { id: "dellapaolera",name: "Mark della Paolera", last: "della Paolera",level: "3.0", rating: 2.98, status: "Confirmed" },
         { id: "finelli",     name: "Jon Finelli",        last: "Finelli",      level: "3.0", rating: 2.70, status: "Confirmed" },
         { id: "elliott",     name: "Brian Elliott",      last: "Elliott",      level: "3.0", rating: 2.58, status: "Confirmed" },
+        { id: "fekete",      name: "Keith Fekete",       last: "Fekete",       level: "3.0", rating: 3.00, status: "Confirmed" },
       ];
       var playerById = {};
       PLAYERS.forEach(function (p) { playerById[p.id] = p; });
@@ -804,7 +805,7 @@
         smith: "smith", neiss: "neiss",
         emmert: "emmert", gamez: "gamez", furman: "furman",
         dellapaolera: "della-paolera", finelli: "finelli",
-        elliott: "elliott"
+        elliott: "elliott", fekete: "fekete"
       };
       var playerBySlug = {};
       PLAYERS.forEach(function (p) { playerBySlug[SLUG_BY_ID[p.id]] = p; });
@@ -1254,7 +1255,7 @@
         steve: "meihaus", tom: "hessler", marc: "tronzo",
         patrick: "smith", pat: "smith", grant: "neiss",
         chuck: "emmert", julio: "gamez", robert: "furman",
-        mark: "della-paolera", jon: "finelli"
+        mark: "della-paolera", jon: "finelli", keith: "fekete"
       };
       var linkParam = readPlayerParam();
       if (linkParam) {
@@ -1568,6 +1569,8 @@
          whosinMarks: playerId -> { dateIdx: "Y"|"M"|"N" } */
       var whosinMarks = {};
       PLAYERS.forEach(function (p) { whosinMarks[p.id] = {}; });
+      DATES.forEach(function (d, i) { whosinMarks.smith[i] = "Y"; });
+      whosinMarks.meihaus[0] = "Y";
       function whosinNames(i, code) {
         var list = code === ""
           ? PLAYERS.filter(function (p) { return !whosinMarks[p.id][i]; })
