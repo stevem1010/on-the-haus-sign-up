@@ -718,7 +718,7 @@
         </details>
 
         <details class="info">
-          <summary>Roster &amp; ratings <span class="chev">▾</span></summary>
+          <summary>Roster &amp; ratings — 12 registered <span class="chev">▾</span></summary>
           <div class="body">
             <div id="rosterList"></div>
             <p style="color:var(--ink-soft); font-size:14px; margin-top:10px;">Ratings shown are TennisRecord dynamic ratings from late November 2026, for lineup context only — your official NTRP is what counts with the league.</p>
@@ -781,7 +781,7 @@
 
       /* ---------------- Data ---------------- */
       var PLAYERS = [
-        { id: "meihaus",     name: "Steve Meihaus",      last: "Meihaus",      level: "3.5", rating: 3.22, status: "Captain" },
+        { id: "meihaus",     name: "Steve Meihaus",      last: "Meihaus",      level: "3.5", rating: 3.22, status: "Confirmed" },
         { id: "hessler",     name: "Tom Hessler",        last: "Hessler",      level: "3.5", rating: 3.64, status: "Confirmed" },
         { id: "tronzo",      name: "Marc Tronzo",        last: "Tronzo",       level: "3.5", rating: 3.49, status: "Confirmed" },
         { id: "smith",       name: "Patrick Smith",      last: "Smith",        level: "3.5", rating: 3.42, status: "Confirmed" },
@@ -1604,8 +1604,9 @@
         var row = document.createElement("div");
         row.className = "roster-row";
         row.innerHTML = '<span class="rn">' + esc(p.name) +
-          (p.status !== "Confirmed" ? '<span class="sub">' + esc(p.status) + ' — not yet registered</span>' : "") +
-          (p.id === "meihaus" ? '<span class="sub">Captain</span>' : "") +
+          (p.status === "Confirmed" || p.status === "Captain"
+            ? '<span class="sub">Registered' + (p.id === "meihaus" ? " · Captain" : "") + '</span>'
+            : '<span class="sub">' + esc(p.status) + ' — not yet registered</span>') +
           '</span><span class="lvl">' + esc(p.level) + '</span><span class="rt">' + ratingText(p) + "</span>";
         rosterEl.appendChild(row);
       });
