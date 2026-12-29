@@ -306,6 +306,9 @@
       .seg button[data-v="Y"][aria-pressed="true"] { background: var(--yes-bg); border-color: var(--yes-bg); color: var(--yes-ink); }
       .seg button[data-v="M"][aria-pressed="true"] { background: var(--maybe-bg); border-color: var(--maybe-bg); color: var(--maybe-ink); }
       .seg button[data-v="N"][aria-pressed="true"] { background: var(--no-bg); border-color: var(--ink-soft); color: var(--ink); }
+      .seg button[data-v="S"][aria-pressed="true"] { background: var(--ball); border-color: var(--ball); color: var(--ball-ink); }
+      .seg button[data-v="S"]:disabled { opacity: .4; cursor: not-allowed; }
+      .badge.singles { background: var(--ball); color: var(--ball-ink); }
       @media (max-width: 480px) {
         .tab { font-size: 15px; padding: 8px 2px; }
         .date-row { flex-wrap: wrap; }
@@ -574,7 +577,7 @@
         </div>
 
         <h2 class="section-title" id="datesTitle"><span class="step-num">2</span>Mark your Mondays</h2>
-        <p class="lede" id="datesLede">For each Monday: <strong>In</strong> if you want to play, <strong>Maybe</strong> if you could be a backup, <strong>Out</strong> if you can&rsquo;t. You don&rsquo;t have to mark them all in one sitting — answer just the Monday you know about and send that; you can come back for the rest anytime. These are the official match dates — opponent, start time, and courts are listed under each Monday.</p>
+        <p class="lede" id="datesLede">For each Monday: <strong>In</strong> if you want to play, <strong>Maybe</strong> if you could be a backup, <strong>Out</strong> if you can&rsquo;t. Willing to play the singles line that night? Also tap <strong>Singles</strong> on that Monday. You don&rsquo;t have to mark them all in one sitting — answer just the Monday you know about and send that; you can come back for the rest anytime. These are the official match dates — opponent, start time, and courts are listed under each Monday.</p>
         <div class="card" id="datesCard">
           <div class="bulk-row">
             <button class="btn small" id="bulkAllIn" type="button">Mark all In</button>
@@ -938,7 +941,11 @@
       }
 
       /* ================= SIGN-UP ================= */
-      var signup = { playerId: null, marks: {} }; /* marks: dateIdx -> "Y"|"M"|"N" */
+      var signup = { playerId: null, marks: {}, singles: {} };
+      /* marks: dateIdx -> "Y"|"M"|"N"; singles: dateIdx -> true when the
+         player is willing to play the singles line that match. Encoded in
+         the submission line as an S suffix: "1/11 YS" = In + singles,
+         "1/25 MS" = Maybe + singles. Lines without S are unchanged. */
       /* On a personal link this holds the one player the page is locked to;
          null on the captain's master link, where anyone can be picked. */
       var lockedPlayerId = null;
@@ -1010,16 +1017,44 @@
           btn.textContent = opt[1];
           btn.addEventListener("click", function () {
             var wasSet = signup.marks[i] === opt[0];
-            if (wasSet) { delete signup.marks[i]; }
-            else { signup.marks[i] = opt[0]; }
+            if (wasSet) { delete signup.marks[i]; delete signup.singles[i]; }
+            else {
+              signup.marks[i] = opt[0];
+              if (opt[0] === "N") delete signup.singles[i];
+            }
             paintSignupRow(i);
             renderSummary();
-            /* Un-marking stays put; a fresh answer advances to the next
-               blank Monday, or to step 3 once every date is marked. */
-            if (!wasSet) advanceFromDate(i);
+            /* Un-marking stays put. Out advances at once (no Singles to
+               add). In/Maybe advance after a short pause so the Singles
+               toggle on this row can still be tapped; tapping Singles
+               cancels the pending advance. */
+            if (!wasSet) {
+              if (opt[0] === "N") { cancelAdvance(); advanceFromDate(i); }
+              else scheduleAdvance(i);
+            } else {
+              cancelAdvance();
+            }
           });
           seg.appendChild(btn);
         });
+        var sBtn = document.createElement("button");
+        sBtn.type = "button";
+        sBtn.setAttribute("data-v", "S");
+        sBtn.setAttribute("aria-pressed", "false");
+        sBtn.setAttribute("aria-label", "Willing to play singles on " + d.label);
+        sBtn.textContent = "Singles";
+        sBtn.addEventListener("click", function () {
+          cancelAdvance();
+          if (signup.singles[i]) { delete signup.singles[i]; }
+          else {
+            signup.singles[i] = true;
+            /* Volunteering for singles with no mark yet means In. */
+            if (!signup.marks[i]) signup.marks[i] = "Y";
+          }
+          paintSignupRow(i);
+          renderSummary();
+        });
+        seg.appendChild(sBtn);
         row.appendChild(info);
         row.appendChild(seg);
         signupDatesEl.appendChild(row);
@@ -1027,8 +1062,25 @@
       function paintSignupRow(i) {
         var seg = signupDatesEl.children[i].querySelector(".seg");
         seg.querySelectorAll("button").forEach(function (btn) {
-          btn.setAttribute("aria-pressed", signup.marks[i] === btn.getAttribute("data-v") ? "true" : "false");
+          var v = btn.getAttribute("data-v");
+          if (v === "S") {
+            btn.setAttribute("aria-pressed", signup.singles[i] ? "true" : "false");
+            btn.disabled = signup.marks[i] === "N";
+          } else {
+            btn.setAttribute("aria-pressed", signup.marks[i] === v ? "true" : "false");
+          }
         });
+      }
+      var advanceTimer = null;
+      function cancelAdvance() {
+        if (advanceTimer) { clearTimeout(advanceTimer); advanceTimer = null; }
+      }
+      function scheduleAdvance(i) {
+        cancelAdvance();
+        advanceTimer = setTimeout(function () {
+          advanceTimer = null;
+          advanceFromDate(i);
+        }, 900);
       }
       function paintAllSignupRows() { DATES.forEach(function (_, i) { paintSignupRow(i); }); }
 
@@ -1064,7 +1116,9 @@
         scrollToEl(document.getElementById("sendCard"));
       });
       document.getElementById("bulkClear").addEventListener("click", function () {
+        cancelAdvance();
         signup.marks = {};
+        signup.singles = {};
         paintAllSignupRows(); renderSummary();
       });
 
@@ -1072,7 +1126,10 @@
         if (!signup.playerId) return null;
         var parts = [];
         DATES.forEach(function (d, i) {
-          if (signup.marks[i]) parts.push(d.short + " " + signup.marks[i]);
+          if (signup.marks[i]) {
+            parts.push(d.short + " " + signup.marks[i] +
+              (signup.singles[i] && signup.marks[i] !== "N" ? "S" : ""));
+          }
         });
         if (!parts.length) return null;
         return playerById[signup.playerId].last + ": " + parts.join(", ");
@@ -1291,7 +1348,8 @@
       /* ================= CAPTAIN'S HUB ================= */
       /* hubMarks: playerId -> { dateIdx: "Y"|"M"|"N" } */
       var hubMarks = {};
-      PLAYERS.forEach(function (p) { hubMarks[p.id] = {}; });
+      var hubSingles = {}; /* playerId -> { dateIdx: true } */
+      PLAYERS.forEach(function (p) { hubMarks[p.id] = {}; hubSingles[p.id] = {}; });
       var hubDate = 0;
       var SLOT_IDS = ["S", "D1a", "D1b", "D2a", "D2b", "D3a", "D3b"];
 
@@ -1324,10 +1382,16 @@
             }
           });
           if (!player) { skipped.push(line.slice(0, 28)); return; }
-          var re = /(\d{1,2}\/\d{1,2})\s*[-:]?\s*([YMN])/gi, m, any = false;
+          var re = /(\d{1,2}\/\d{1,2})\s*[-:]?\s*([YMN])(S)?/gi, m, any = false;
           while ((m = re.exec(line)) !== null) {
             var idx = dateIndexByShort[m[1]];
-            if (idx !== undefined) { hubMarks[player.id][idx] = m[2].toUpperCase(); any = true; }
+            if (idx !== undefined) {
+              var code = m[2].toUpperCase();
+              hubMarks[player.id][idx] = code;
+              if (m[3] && code !== "N") hubSingles[player.id][idx] = true;
+              else delete hubSingles[player.id][idx];
+              any = true;
+            }
           }
           if (any) loaded++; else skipped.push(line.slice(0, 28));
         });
@@ -1360,6 +1424,7 @@
         var row = document.createElement("div");
         row.className = "p-row";
         row.innerHTML = '<div class="who"><span class="nm">' + esc(p.name) + '</span>' +
+          (hubSingles[p.id][i] ? ' <span class="badge singles" title="Willing to play singles">S</span>' : '') +
           '<span class="meta"> · ' + esc(p.level) + ' · ' + ratingText(p) + '</span></div>';
         var btn = document.createElement("button");
         btn.type = "button";
@@ -1369,6 +1434,7 @@
         btn.addEventListener("click", function () {
           var next = CYCLE[v];
           if (next) hubMarks[p.id][i] = next; else delete hubMarks[p.id][i];
+          if (next === "N" || !next) delete hubSingles[p.id][i];
           renderHub();
         });
         row.appendChild(btn);
@@ -1409,7 +1475,7 @@
             var o = document.createElement("option");
             o.value = p.id;
             var st = hubMarks[p.id][hubDate];
-            o.textContent = p.last + (st ? " (" + STATUS_LABEL[st] + ")" : " (no reply)");
+            o.textContent = p.last + (st ? " (" + STATUS_LABEL[st] + (hubSingles[p.id][hubDate] ? ", singles" : "") + ")" : " (no reply)");
             sel.appendChild(o);
           });
           sel.value = cur;
