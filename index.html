@@ -715,13 +715,13 @@
               <li><strong>Maybe</strong> — you&rsquo;re the backup list. If someone drops, Steve calls the Maybes first.</li>
               <li><strong>Out</strong> — don&rsquo;t call me that week.</li>
               <li>Mark the whole season once, up front. If something changes, re-mark that date and send Steve a fresh line — newest line wins.</li>
-              <li>Lineups get built from the In list, in rating order with proven pairs kept together where possible. With 11 on the roster, about 4 guys sit each week — rotation is normal, not a demotion.</li>
+              <li>Lineups get built from the In list, in rating order with proven pairs kept together where possible. With 13 on the roster, about 6 guys sit each week — rotation is normal, not a demotion.</li>
             </ul>
           </div>
         </details>
 
         <details class="info">
-          <summary>Roster &amp; ratings — 12 registered <span class="chev">▾</span></summary>
+          <summary>Roster &amp; ratings — 13 registered <span class="chev">▾</span></summary>
           <div class="body">
             <div id="rosterList"></div>
             <p style="color:var(--ink-soft); font-size:14px; margin-top:10px;">Ratings shown are TennisRecord dynamic ratings from late November 2026, for lineup context only — your official NTRP is what counts with the league.</p>
@@ -796,6 +796,7 @@
         { id: "finelli",     name: "Jon Finelli",        last: "Finelli",      level: "3.0", rating: 2.70, status: "Confirmed" },
         { id: "elliott",     name: "Brian Elliott",      last: "Elliott",      level: "3.0", rating: 2.58, status: "Confirmed" },
         { id: "fekete",      name: "Keith Fekete",       last: "Fekete",       level: "3.0", rating: 3.00, status: "Confirmed" },
+        { id: "midkiff",     name: "Jason Midkiff",      last: "Midkiff",      level: "3.0", rating: 3.00, status: "Confirmed" },
       ];
       var playerById = {};
       PLAYERS.forEach(function (p) { playerById[p.id] = p; });
@@ -808,7 +809,7 @@
         smith: "smith", neiss: "neiss",
         emmert: "emmert", gamez: "gamez", furman: "furman",
         dellapaolera: "della-paolera", finelli: "finelli",
-        elliott: "elliott", fekete: "fekete"
+        elliott: "elliott", fekete: "fekete", midkiff: "midkiff"
       };
       var playerBySlug = {};
       PLAYERS.forEach(function (p) { playerBySlug[SLUG_BY_ID[p.id]] = p; });
@@ -1312,7 +1313,8 @@
         steve: "meihaus", tom: "hessler", marc: "tronzo",
         patrick: "smith", pat: "smith", grant: "neiss",
         chuck: "emmert", julio: "gamez", robert: "furman",
-        mark: "della-paolera", jon: "finelli", keith: "fekete"
+        mark: "della-paolera", jon: "finelli", keith: "fekete",
+        jason: "midkiff"
       };
       var linkParam = readPlayerParam();
       if (linkParam) {
