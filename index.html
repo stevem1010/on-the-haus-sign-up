@@ -478,6 +478,34 @@
       .whosin-group .names.none-yet { font-style: italic; }
       .updated-line { color: var(--ink-soft); font-size: 14px; margin: 0 0 14px; }
 
+
+      /* ---------- Captain's announcements ---------- */
+      .announce-board {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-left: 6px solid var(--ball);
+        border-radius: 10px;
+        box-shadow: var(--shadow);
+        padding: 14px 16px 6px;
+        margin: 18px 0 4px;
+      }
+      .announce-board h2 {
+        font-family: "Barlow Condensed", sans-serif;
+        font-size: 22px; font-weight: 700; letter-spacing: .04em;
+        text-transform: uppercase; margin: 0 0 4px; color: var(--green-deep);
+      }
+      @media (prefers-color-scheme: dark) { .announce-board h2 { color: var(--ink); } }
+      .announce-item { padding: 9px 0 11px; border-bottom: 1px solid var(--line); }
+      .announce-item:last-child { border-bottom: none; }
+      .announce-meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; }
+      .announce-date {
+        background: var(--ball); color: var(--ball-ink);
+        border-radius: 999px; padding: 2px 10px;
+        font-size: 12.5px; font-weight: 700; letter-spacing: .02em;
+      }
+      .announce-title { font-weight: 700; font-size: 16.5px; }
+      .announce-body { margin: 5px 0 0; color: var(--ink-soft); white-space: pre-line; }
+
       /* ---------- Info ---------- */
       details.info {
         background: var(--surface);
@@ -557,6 +585,11 @@
     </nav>
 
     <main>
+      <!-- ================= CAPTAIN'S ANNOUNCEMENTS ================= -->
+      <section class="announce-board" id="announceBoard" aria-label="Captain's announcements" hidden>
+        <h2>Captain&rsquo;s announcements</h2>
+        <div id="announceList"></div>
+      </section>
       <!-- ================= SIGN-UP VIEW ================= -->
       <section class="view active" id="view-signup" aria-labelledby="tab-signup">
         <div class="install-hint" id="installHint" hidden>
@@ -1678,6 +1711,54 @@
           '</span><span class="lvl">' + esc(p.level) + '</span><span class="rt">' + ratingText(p) + "</span>";
         rosterEl.appendChild(row);
       });
+
+      /* ================= CAPTAIN'S ANNOUNCEMENTS =================
+         Announcements live in announcements.json next to this page on
+         GitHub Pages, so posting a new one only means updating that
+         file — no page republish. Fetched fresh at every load; if the
+         fetch fails, the embedded seed below shows instead and the
+         rest of the page is unaffected. Newest first, max 6 shown. */
+      (function renderAnnouncements() {
+        var FALLBACK = [{
+          date: "2026-12-30",
+          title: "Welcome to On the Haus",
+          body: "Spring season starts Monday, Jan 11 at Paseo, 8pm. Please mark your In/Maybe/Out for as many dates as you can, and tap the Singles button any week you are willing to play singles. Announcements from the captain will appear here. \u2014 Steve"
+        }];
+        function fmtDate(s) {
+          var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || ""));
+          if (!m) return String(s || "");
+          var d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3]));
+          return d.toLocaleDateString("en-US",
+            { weekday: "short", month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+        }
+        function show(list) {
+          var items = (Array.isArray(list) ? list : [])
+            .filter(function (a) { return a && (a.title || a.body); })
+            .slice()
+            .sort(function (a, b) { return String(b.date || "").localeCompare(String(a.date || "")); })
+            .slice(0, 6);
+          if (!items.length) return;
+          var board = document.getElementById("announceBoard");
+          var el = document.getElementById("announceList");
+          if (!board || !el) return;
+          el.innerHTML = items.map(function (a) {
+            return '<article class="announce-item">' +
+              '<div class="announce-meta">' +
+                (a.date ? '<span class="announce-date">' + esc(fmtDate(a.date)) + "</span>" : "") +
+                (a.title ? '<span class="announce-title">' + esc(a.title) + "</span>" : "") +
+              "</div>" +
+              (a.body ? '<p class="announce-body">' + esc(a.body) + "</p>" : "") +
+              "</article>";
+          }).join("");
+          board.hidden = false;
+        }
+        try {
+          fetch("announcements.json?t=" + Date.now(), { cache: "no-store" })
+            .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+            .then(show)
+            .catch(function () { show(FALLBACK); });
+        } catch (e) { show(FALLBACK); }
+      })();
     </script>
   </body>
 </html>
