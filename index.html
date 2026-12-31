@@ -1380,6 +1380,55 @@
       }
       renderSummary();
 
+      /* ---------------- Visit beacon ----------------
+         Steven asked (Dec 30, 2026) to be told when players open the
+         site, even if they only look. On each page load this posts one
+         silent row to the same Google Form the sign-ups use, marked
+         Player="VISIT:<slug>", Availability="visit" — the hourly
+         availability sync skips VISIT rows, and a separate hourly job
+         (on-the-haus-visit-alerts) batches them into one alert.
+         (A separate "On the Haus Visits" form was preferred but Google
+         Forms is not connected, so the marker rows are the log.)
+         Steven's own views never log: ?player=captain and
+         ?player=meihaus (or the steve alias) return early, and that
+         exclusion is remembered in localStorage so his later no-tag
+         opens on the same browser don't log either. A player's slug is
+         likewise remembered, so a later no-tag open (e.g. from a Home
+         Screen icon) still logs as him. No/unknown tag with nothing
+         remembered logs as "unknown". Only the live GitHub Pages host
+         logs — artifact previews and local copies stay silent.
+         Fire-and-forget: any failure is swallowed and the page works
+         exactly as before. Runs once per page load; tab switches do
+         not re-log. */
+      (function logVisit() {
+        try {
+          if (window.__adMeInVisitLogged) return;
+          window.__adMeInVisitLogged = true;
+          if (window.location.hostname !== "stevem1010.github.io") return;
+          var slug = null;
+          if (linkParam === "captain" || (linkPlayer && linkPlayer.id === "meihaus")) {
+            try { localStorage.setItem("admein-player", "meihaus"); } catch (e) {}
+            return;
+          }
+          if (linkPlayer) {
+            slug = SLUG_BY_ID[linkPlayer.id];
+            try { localStorage.setItem("admein-player", slug); } catch (e) {}
+          } else if (!linkParam) {
+            var stored = null;
+            try { stored = localStorage.getItem("admein-player"); } catch (e) {}
+            if (stored === "meihaus") return;
+            if (stored && playerBySlug[stored]) slug = stored;
+          }
+          if (!slug) slug = "unknown";
+          var body = new URLSearchParams();
+          body.set("entry.1173326497", "VISIT:" + slug);
+          body.set("entry.666829375", "visit");
+          fetch("https://docs.google.com/forms/d/e/1FAIpQLSf8zI1SoMWkCd_znJJ7TtT7WOijIbEBiExP2rSKMpmnvd8IkQ/formResponse", {
+            method: "POST", mode: "no-cors", keepalive: true, body: body
+          }).catch(function () { /* visit logging is best-effort */ });
+        } catch (e) { /* never let the beacon break the page */ }
+      })();
+
       /* ================= CAPTAIN'S HUB ================= */
       /* hubMarks: playerId -> { dateIdx: "Y"|"M"|"N" } */
       var hubMarks = {};
